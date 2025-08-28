@@ -1,0 +1,9 @@
+diff a/ODYSSEY.vbp b/ODYSSEY.vbp	(rejected hunks)
+@@ -453,7 +453,6 @@
+ Form=frm\frmDPModifyPackagePriceConfiguration.frm
+ Form=frm\frmDPAddContractPriceConfiguration.frm
+ Form=frm\frmDPModifyContractPriceConfiguration.frm
+-Form=frm\frmDPExport.frm
+ Form=frm\frmQantasLoyaltyItemInclusion.frm
+ Form=frm\frmQantasLoyaltyMaintenance.frm
+ Form=frm\frmQantasLoyaltyModify.frm

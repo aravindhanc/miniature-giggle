@@ -1,0 +1,219 @@
+[Root]
+Most Recent Package=Dep File 1
+
+
+[Package|SideVB Dep1|Root]
+SubWizProgID=PDWizard.DepPkgSubWiz
+BuildFolder=S:\DLLS\SIDEBAR
+Controls Design-Time Support=Yes
+
+[Package|SideVB Dep1|Configure DAO ISAMs]
+Applicable=No
+
+[Package|SideVB Dep1|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|SideVB Dep1|Files Found]
+
+[Package|SideVB Dep1|Files Released]
+
+[Package|SideVB Dep1|Missing Dependency Information]
+
+[Package|SideVB Dep1|Out-of-Date Dependency Information]
+
+[Package|SideVB Dep1|Files Added]
+C:\WINNT\System32\MsStkPrp.dll=This file is needed for usercontrol design-time support.
+
+[Package|SideVB Dep1|Files Removed]
+
+[Package|SideVB Dep1|Files In Project]
+S:\DLLS\SIDEBAR\SBARVB.OCX=Yes
+C:\WINNT\system32\MSVBVM60.DLL=Yes
+C:\WINNT\system32\OLEAUT32.DLL=Yes
+C:\WINNT\system32\OLEPRO32.DLL=Yes
+C:\WINNT\system32\ASYCFILT.DLL=Yes
+C:\WINNT\system32\STDOLE2.TLB=Yes
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINNT\system32\MSSTKPRP.DLL=Yes
+
+[Package|SideVB Dep1|Configure Registry Files]
+Applicable=
+
+[Package|SideVB Dep1|Configure Remote Servers]
+Applicable=
+
+[Package|SideVB Dep1|Install Locations]
+S:\DLLS\SIDEBAR\SBARVB.OCX=$(AppPath)
+C:\WINNT\system32\MSVBVM60.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\STDOLE2.TLB=$(WinSysPathSysFile)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSSTKPRP.DLL=$(WinSysPath)
+
+[Package|SideVB Dep1|Configure Shared Files]
+Applicable=
+
+[Package|SideVB Dep1|DepFile]
+DepCabFile=sbarvb.CAB
+DepCabRun=sbarvb.INF
+
+[Package|SideVB Dep1|Package]
+PackageFolder=S:\DLLS\SIDEBAR
+ProjectFolder=S:\DLLS\SIDEBAR\SRC
+ServerSideCab=
+File1=S:\DLLS\SIDEBAR\sbarvb.DEP
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|Sidebar Setup|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=S:\DLLS\SIDEBAR
+Controls Design-Time Support=Yes
+
+[Package|Sidebar Setup|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Sidebar Setup|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Sidebar Setup|Files Found]
+
+[Package|Sidebar Setup|Files Released]
+
+[Package|Sidebar Setup|Missing Dependency Information]
+
+[Package|Sidebar Setup|Out-of-Date Dependency Information]
+
+[Package|Sidebar Setup|Files Added]
+c:\winnt\system32\msstkprp.dll=This file is needed for usercontrol design-time support.
+
+[Package|Sidebar Setup|Files Removed]
+
+[Package|Sidebar Setup|Files In Project]
+S:\DLLS\SIDEBAR\SBARVB.OCX=Yes
+C:\WINNT\system32\MSVBVM60.DLL=Yes
+C:\WINNT\system32\OLEAUT32.DLL=Yes
+C:\WINNT\system32\OLEPRO32.DLL=Yes
+C:\WINNT\system32\ASYCFILT.DLL=Yes
+C:\WINNT\system32\STDOLE2.TLB=Yes
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINNT\system32\MSSTKPRP.DLL=Yes
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINNT\system32\VB6STKIT.DLL=Yes
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+
+[Package|Sidebar Setup|Configure Registry Files]
+Applicable=No
+
+[Package|Sidebar Setup|Configure Remote Servers]
+Applicable=No
+
+[Package|Sidebar Setup|Install Locations]
+S:\DLLS\SIDEBAR\SBARVB.OCX=$(AppPath)
+C:\WINNT\system32\MSVBVM60.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\STDOLE2.TLB=$(WinSysPathSysFile)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSSTKPRP.DLL=$(WinSysPath)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+
+[Package|Sidebar Setup|Configure Shared Files]
+Applicable=Yes
+S:\DLLS\SIDEBAR\SBARVB.OCX=No
+
+[Package|Sidebar Setup|DepFile]
+DepCabFile=sbarvb.CAB
+DepCabRun=sbarvb.INF
+
+[Package|Sidebar Setup|Distribution]
+Type=single
+Size=
+Title=SideBar
+
+[Package|Sidebar Setup|Package]
+PackageFolder=S:\DLLS\SIDEBAR
+ProjectFolder=S:\DLLS\SIDEBAR\SRC
+ServerSideCab=
+File1=S:\DLLS\SIDEBAR\setup.exe
+File2=S:\DLLS\SIDEBAR\Setup.Lst
+File3=S:\DLLS\SIDEBAR\sbarvb.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|Dep File 1|Root]
+SubWizProgID=PDWizard.DepPkgSubWiz
+BuildFolder=D:\Data\Software Development\DLLS\SIDEBAR
+Controls Design-Time Support=Yes
+
+[Package|Dep File 1|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Dep File 1|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Dep File 1|Files Found]
+
+[Package|Dep File 1|Files Released]
+
+[Package|Dep File 1|Missing Dependency Information]
+
+[Package|Dep File 1|Out-of-Date Dependency Information]
+
+[Package|Dep File 1|Files Added]
+C:\WINNT\System32\MsStkPrp.dll=This file is needed for usercontrol design-time support.
+
+[Package|Dep File 1|Files Removed]
+
+[Package|Dep File 1|Files In Project]
+D:\Data\Software Development\DLLS\SIDEBAR\SBARVB.OCX=Yes
+C:\WINNT\system32\msvbvm60.dll=Yes
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINNT\system32\MSSTKPRP.DLL=Yes
+
+[Package|Dep File 1|Configure Registry Files]
+Applicable=
+
+[Package|Dep File 1|Configure Remote Servers]
+Applicable=
+
+[Package|Dep File 1|Install Locations]
+D:\Data\Software Development\DLLS\SIDEBAR\SBARVB.OCX=$(AppPath)
+C:\WINNT\system32\msvbvm60.dll=$(WinSysPathSysFile)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSSTKPRP.DLL=$(WinSysPath)
+
+[Package|Dep File 1|Configure Shared Files]
+Applicable=
+
+[Package|Dep File 1|DepFile]
+DepCabFile=sbarvb.CAB
+DepCabRun=sbarvb.INF
+
+[Package|Dep File 1|Package]
+PackageFolder=D:\Data\Software Development\DLLS\SIDEBAR
+ProjectFolder=D:\Data\Software Development\DLLS\SIDEBAR\SRC
+ServerSideCab=
+File1=D:\Data\Software Development\DLLS\SIDEBAR\sbarvb.DEP
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz

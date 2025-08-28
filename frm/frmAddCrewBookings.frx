@@ -1,0 +1,20 @@
+ÿRules :
+Package must exist in a Tour Series
+Package Name must begin with "$"
+Package Type must be "XCrew" (#11)
+Package Status must be "On Sale" or "Pending"
+Package can only have one Price Plan (Single or Crew - Single)
+Package cannot contain any "Optional" or "Default Optional" items
+Package must be available for the departure date
+Package Departure Dates must be for future dates
+If the package is already booked on the departure date then it is skipped
+Promotions (associated with the packages) are NOT processed
+ÿÍRules :
+Package does not need to exist in a tour series
+Package Status must be "On Sale" or "Pending"
+Package can only have one Price Plan (Single Adult)
+Package cannot contain any "Optional" or "Default Optional" items
+Package must be available for the departure date
+Package Departure Dates must be for future dates
+If the package is already booked on the departure date then it is skipped
+Promotions (associated with the packages) are NOT processed

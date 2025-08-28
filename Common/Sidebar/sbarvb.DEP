@@ -1,0 +1,17 @@
+[Version]
+Version=1.0.0.0
+
+[SBARVB.OCX <0009>]
+Dest=$(AppPath)
+Date=24/02/2001
+Time=10:46
+Version=1.0.0.0
+CABFilename=sbarvb.CAB
+CABINFFile=sbarvb.INF
+Uses1=msvbvm60.dll
+Uses2=OLEAUT32.DLL
+Uses3=OLEPRO32.DLL
+Uses4=ASYCFILT.DLL
+Uses5=STDOLE2.TLB
+Uses6=COMCAT.DLL
+Uses7=MSSTKPRP.DLL

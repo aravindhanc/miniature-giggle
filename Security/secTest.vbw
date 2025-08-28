@@ -1,0 +1,15 @@
+modSecurity = -30, 133, 650, 529, C
+modSecurityGlobal = 10, 64, 650, 521, 
+frmSecObjects = 19, 72, 662, 392, C, 69, 112, 668, 571, C
+frmSecMenBuild = -11, 21, 646, 460, , 5, 2, 614, 486, C
+frmSecGroupNames = 132, 132, 636, 576, C, 22, 22, 385, 342, C
+modSecuritySubMain = -12, 54, 518, 374, C
+frmMenuOptions = 40, 51, 621, 522, C, 134, 18, 540, 478, C
+frmMenuDefPopUp = 67, 52, 633, 496, C, 129, 66, 695, 510, C
+mdiSecMenuMaint = 88, 88, 628, 532, C, 15, 82, 654, 607, C
+frmSecObjGroups = 115, 20, 655, 464, C, 49, 16, 589, 460, C
+frmSecProgOptions = 23, 26, 686, 484, C, 0, 0, 540, 444, C
+frmSecObjGroups2 = 43, 61, 638, 505, C, 22, 22, 473, 466, C
+ctlSecMenuList = 44, 163, 635, 607, C, 203, 124, 567, 568, C
+ctlSecTopicList = 132, 132, 590, 576, C, 88, 88, 546, 532, C
+ctlSecObjectList = 40, 46, 616, 490, , 66, 66, 524, 510, C

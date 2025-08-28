@@ -1,0 +1,9 @@
+SCC = This is a Source Code Control file
+
+[fieldSelect.vbp]
+SCC_Aux_Path = "C:\Program Files\Microsoft Visual Studio\Common\VSS"
+SCC_Project_Name = "$/BEV2/AdHoc", YCAAAAAA
+
+[TestSelections.vbp]
+SCC_Aux_Path = "C:\Program Files\Microsoft Visual Studio\Common\VSS"
+SCC_Project_Name = "$/BEV2/AdHoc", YCAAAAAA

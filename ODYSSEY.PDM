@@ -1,0 +1,362 @@
+[Root]
+Most Recent Package=Odyssey Setup Package
+
+
+[Package|Standard Setup Package 1|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Data\Odyssey\BEV2\Package
+
+[Package|Standard Setup Package 1|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Standard Setup Package 1|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Standard Setup Package 1|Files Found]
+
+[Package|Standard Setup Package 1|Files Released]
+
+[Package|Standard Setup Package 1|Missing Dependency Information]
+
+[Package|Standard Setup Package 1|Out-of-Date Dependency Information]
+C:\Program Files\Microsoft Office 2003\OFFICE11\MSCAL.OCX=
+C:\WINNT\system32\scrrun.dll=
+
+[Package|Standard Setup Package 1|Files Added]
+
+[Package|Standard Setup Package 1|Files Removed]
+
+[Package|Standard Setup Package 1|Files In Project]
+C:\Data\Odyssey\BEV2\odysseyAdmin.exe=Yes
+C:\WINNT\system32\MSVBVM60.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINNT\system32\Ctl3d.dll=Yes
+C:\WINNT\system32\MSSTDFMT.DLL=Yes
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\xqviewer.dll=Yes
+C:\Program Files\Seagate Software\Report Designer Component\craxdrt.dll=Yes
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\sviewhlp.dll=Yes
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\crviewer.dll=Yes
+C:\WINNT\system32\scrrun.dll=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT.DLL=Yes
+C:\Program Files\Common Files\System\ado\msadox.dll=Yes
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=Yes
+C:\Data\Odyssey\Common\dll\Aclient.dll=Yes
+C:\Data\Odyssey\Common\dll\AShop.dll=Yes
+C:\Data\Odyssey\Common\cls\IShellFolder_Type_Library\ISHF_Ex.tlb=Yes
+C:\Data\Odyssey\Common\cls\VB6_Folder_Browser\Release\vbalFlBr6.dll=Yes
+C:\WINNT\system32\MSBIND.DLL=Yes
+C:\Program Files\Microsoft Office\Office\MSACC9.OLB=Yes
+C:\WINNT\system32\cdosys.dll=Yes
+C:\Program Files\Common Files\Designer\MSDERUN.DLL=Yes
+C:\WINNT\system32\MSDBRPTR.DLL=Yes
+C:\Program Files\Microsoft Office\Office\MSWORD9.OLB=Yes
+C:\Data\Odyssey\Common\ctl\FieldSelect\fieldSelect.ocx=Yes
+C:\WINNT\system32\COMDLG32.OCX=Yes
+C:\WINNT\system32\MSFLXGRD.OCX=Yes
+C:\WINNT\system32\MSMAPI32.OCX=Yes
+C:\Program Files\Microsoft Office 2003\OFFICE11\MSCAL.OCX=Yes
+C:\WINNT\system32\Mscomctl.ocx=Yes
+C:\WINNT\system32\MSCOMCT2.OCX=Yes
+C:\WINNT\system32\MSHFLXGD.OCX=Yes
+C:\WINNT\system32\COMCT332.OCX=Yes
+C:\WINNT\system32\MSCOMM32.OCX=Yes
+C:\WINNT\system32\FM20.DLL=Yes
+C:\WINNT\system32\MSDATGRD.OCX=Yes
+C:\WINNT\system32\MSADODC.OCX=Yes
+C:\WINNT\system32\MSDATREP.OCX=Yes
+C:\WINNT\system32\COMCTL32.OCX=Yes
+C:\WINNT\system32\MSMASK32.OCX=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINNT\system32\VB6STKIT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\Data\Odyssey\BEV2\Common\ctl\SecUserPrivs\SecUserPrivs.ocx=Yes
+
+[Package|Standard Setup Package 1|Configure Registry Files]
+Applicable=No
+
+[Package|Standard Setup Package 1|Configure Remote Servers]
+Applicable=No
+
+[Package|Standard Setup Package 1|Install Locations]
+C:\Data\Odyssey\BEV2\odysseyAdmin.exe=$(AppPath)
+C:\WINNT\system32\MSVBVM60.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\Ctl3d.dll=$(WinSysPath)
+C:\WINNT\system32\MSSTDFMT.DLL=$(WinSysPath)
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\xqviewer.dll=$(WinSysPath)
+C:\Program Files\Seagate Software\Report Designer Component\craxdrt.dll=$(WinSysPath)
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\sviewhlp.dll=$(WinSysPath)
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\crviewer.dll=$(WinSysPath)
+C:\WINNT\system32\scrrun.dll=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Common Files\System\ado\msadox.dll=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=$(WinSysPath)
+C:\Program Files\Common Files\System\ado\msado27.tlb=$(WinSysPath)
+C:\Data\Odyssey\Common\dll\Aclient.dll=$(WinSysPath)
+C:\Data\Odyssey\Common\dll\AShop.dll=$(WinSysPath)
+C:\Data\Odyssey\Common\cls\IShellFolder_Type_Library\ISHF_Ex.tlb=$(WinSysPath)
+C:\Data\Odyssey\Common\cls\VB6_Folder_Browser\Release\vbalFlBr6.dll=$(WinSysPath)
+C:\WINNT\system32\MSBIND.DLL=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSACC9.OLB=$(WinSysPath)
+C:\WINNT\system32\cdosys.dll=$(WinSysPath)
+C:\Program Files\Common Files\Designer\MSDERUN.DLL=$(CommonFiles)\designer
+C:\WINNT\system32\MSDBRPTR.DLL=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSWORD9.OLB=$(WinSysPath)
+C:\Data\Odyssey\Common\ctl\FieldSelect\fieldSelect.ocx=$(WinSysPath)
+C:\WINNT\system32\COMDLG32.OCX=$(WinSysPath)
+C:\WINNT\system32\MSFLXGRD.OCX=$(WinSysPath)
+C:\WINNT\system32\MSMAPI32.OCX=$(WinSysPath)
+C:\Program Files\Microsoft Office 2003\OFFICE11\MSCAL.OCX=$(WinSysPath)
+C:\WINNT\system32\Mscomctl.ocx=$(WinSysPath)
+C:\WINNT\system32\MSCOMCT2.OCX=$(WinSysPath)
+C:\WINNT\system32\MSHFLXGD.OCX=$(WinSysPath)
+C:\WINNT\system32\COMCT332.OCX=$(WinSysPath)
+C:\WINNT\system32\MSCOMM32.OCX=$(WinSysPath)
+C:\WINNT\system32\FM20.DLL=$(WinSysPath)
+C:\WINNT\system32\MSDATGRD.OCX=$(WinSysPath)
+C:\WINNT\system32\MSADODC.OCX=$(WinSysPath)
+C:\WINNT\system32\MSDATREP.OCX=$(WinSysPath)
+C:\WINNT\system32\COMCTL32.OCX=$(WinSysPath)
+C:\WINNT\system32\MSMASK32.OCX=$(WinSysPath)
+C:\Data\Odyssey\Common\ctl\SecUserPrivs\SecUserPrivs.ocx=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Data\Odyssey\BEV2\Common\ctl\SecUserPrivs\SecUserPrivs.ocx=$(WinSysPath)
+
+[Package|Standard Setup Package 1|Configure Shared Files]
+Applicable=Yes
+C:\Data\Odyssey\BEV2\odysseyAdmin.exe=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+
+[Package|Standard Setup Package 1|Distribution]
+Type=single
+Size=
+Title=Odyssey
+
+[Package|Standard Setup Package 1|Package]
+PackageFolder=C:\Data\Odyssey\BEV2\Package
+ProjectFolder=C:\Data\Odyssey\BEV2
+ServerSideCab=
+File1=C:\Data\Odyssey\BEV2\Package\setup.exe
+File2=C:\Data\Odyssey\BEV2\Package\Setup.Lst
+File3=C:\Data\Odyssey\BEV2\Package\odysseyAdmin.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+[Package|Standard Setup Package 1|IconGroups]
+Group0=Odyssey
+PrivateGroup0=-1
+Parent0=$(Programs)
+
+[Package|Standard Setup Package 1|Odyssey]
+Icon1=odysseyAdmin.exe
+Title1=Odyssey
+StartIn1=$(AppPath)
+Key1=Icon1
+
+
+[Package|Odyssey Setup Package|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Data\Odyssey\BEV2\Package
+
+[Package|Odyssey Setup Package|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Odyssey Setup Package|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Odyssey Setup Package|Files Found]
+
+[Package|Odyssey Setup Package|Files Released]
+
+[Package|Odyssey Setup Package|Missing Dependency Information]
+C:\Program Files\Odyssey\SecUserPrivs.ocx=
+C:\WINNT\system32\FM20.DLL=
+C:\Program Files\Odyssey\fieldSelect.ocx=
+C:\Program Files\Microsoft Office\Office\MSACC8.OLB=
+C:\Program Files\Microsoft Office\Office\MSWORD9.OLB=
+C:\WINNT\system32\cdosys.dll=
+C:\Program Files\Odyssey\vbalFlBr6.dll=
+C:\Program Files\Odyssey\ISHF_Ex.tlb=
+C:\Program Files\Odyssey\AShop.dll=
+C:\Program Files\Odyssey\Aclient.dll=
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=
+C:\Program Files\Common Files\System\ado\msadox.dll=
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\sviewhlp.dll=
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\xqviewer.dll=
+C:\WINNT\system32\Ctl3d.dll=
+
+[Package|Odyssey Setup Package|Out-of-Date Dependency Information]
+C:\Program Files\Microsoft Office 2003\OFFICE11\MSCAL.OCX=
+C:\WINNT\system32\scrrun.dll=
+C:\WINNT\system32\MSCAL.OCX=
+
+[Package|Odyssey Setup Package|Files Added]
+
+[Package|Odyssey Setup Package|Files Removed]
+
+[Package|Odyssey Setup Package|Files In Project]
+C:\WINNT\system32\MSVBVM60.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINNT\system32\Ctl3d.dll=Yes
+C:\WINNT\system32\MSSTDFMT.DLL=Yes
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\xqviewer.dll=Yes
+C:\Program Files\Seagate Software\Report Designer Component\craxdrt.dll=Yes
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\sviewhlp.dll=Yes
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\crviewer.dll=Yes
+C:\WINNT\system32\scrrun.dll=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT.DLL=Yes
+C:\Program Files\Common Files\System\ado\msadox.dll=Yes
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=Yes
+C:\WINNT\system32\MSBIND.DLL=Yes
+C:\WINNT\system32\cdosys.dll=Yes
+C:\Program Files\Common Files\Designer\MSDERUN.DLL=Yes
+C:\WINNT\system32\MSDBRPTR.DLL=Yes
+C:\Program Files\Microsoft Office\Office\MSWORD9.OLB=Yes
+C:\WINNT\system32\COMDLG32.OCX=Yes
+C:\WINNT\system32\MSFLXGRD.OCX=Yes
+C:\WINNT\system32\MSMAPI32.OCX=Yes
+C:\WINNT\system32\Mscomctl.ocx=Yes
+C:\WINNT\system32\MSCOMCT2.OCX=Yes
+C:\WINNT\system32\MSHFLXGD.OCX=Yes
+C:\WINNT\system32\COMCT332.OCX=Yes
+C:\WINNT\system32\MSCOMM32.OCX=Yes
+C:\WINNT\system32\FM20.DLL=Yes
+C:\WINNT\system32\MSDATGRD.OCX=Yes
+C:\WINNT\system32\MSADODC.OCX=Yes
+C:\WINNT\system32\MSDATREP.OCX=Yes
+C:\WINNT\system32\COMCTL32.OCX=Yes
+C:\WINNT\system32\MSMASK32.OCX=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINNT\system32\VB6STKIT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+N:\Development\Odyssey System Source\odysseyAdmin.exe=Yes
+C:\Program Files\Odyssey\Aclient.dll=Yes
+C:\Program Files\Odyssey\AShop.dll=Yes
+C:\Program Files\Odyssey\ISHF_Ex.tlb=Yes
+C:\Program Files\Odyssey\vbalFlBr6.dll=Yes
+C:\Program Files\Microsoft Office\Office\MSACC8.OLB=Yes
+C:\Program Files\Odyssey\fieldSelect.ocx=Yes
+C:\WINNT\system32\MSCAL.OCX=Yes
+C:\Program Files\Odyssey\SecUserPrivs.ocx=Yes
+
+[Package|Odyssey Setup Package|Configure Registry Files]
+Applicable=No
+
+[Package|Odyssey Setup Package|Configure Remote Servers]
+Applicable=No
+
+[Package|Odyssey Setup Package|Install Locations]
+C:\Data\Odyssey\BEV2\odysseyAdmin.exe=$(AppPath)
+C:\WINNT\system32\MSVBVM60.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\Ctl3d.dll=$(WinSysPath)
+C:\WINNT\system32\MSSTDFMT.DLL=$(WinSysPath)
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\xqviewer.dll=$(WinSysPath)
+C:\Program Files\Seagate Software\Report Designer Component\craxdrt.dll=$(WinSysPath)
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\sviewhlp.dll=$(WinSysPath)
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\crviewer.dll=$(WinSysPath)
+C:\WINNT\system32\scrrun.dll=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Common Files\System\ado\msadox.dll=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=$(WinSysPath)
+C:\Program Files\Common Files\System\ado\msado27.tlb=$(WinSysPath)
+C:\Data\Odyssey\Common\dll\Aclient.dll=$(WinSysPath)
+C:\Data\Odyssey\Common\dll\AShop.dll=$(WinSysPath)
+C:\Data\Odyssey\Common\cls\IShellFolder_Type_Library\ISHF_Ex.tlb=$(WinSysPath)
+C:\Data\Odyssey\Common\cls\VB6_Folder_Browser\Release\vbalFlBr6.dll=$(WinSysPath)
+C:\WINNT\system32\MSBIND.DLL=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSACC9.OLB=$(WinSysPath)
+C:\WINNT\system32\cdosys.dll=$(WinSysPath)
+C:\Program Files\Common Files\Designer\MSDERUN.DLL=$(CommonFiles)\designer
+C:\WINNT\system32\MSDBRPTR.DLL=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSWORD9.OLB=$(WinSysPath)
+C:\Data\Odyssey\Common\ctl\FieldSelect\fieldSelect.ocx=$(WinSysPath)
+C:\WINNT\system32\COMDLG32.OCX=$(WinSysPath)
+C:\WINNT\system32\MSFLXGRD.OCX=$(WinSysPath)
+C:\WINNT\system32\MSMAPI32.OCX=$(WinSysPath)
+C:\Program Files\Microsoft Office 2003\OFFICE11\MSCAL.OCX=$(WinSysPath)
+C:\WINNT\system32\Mscomctl.ocx=$(WinSysPath)
+C:\WINNT\system32\MSCOMCT2.OCX=$(WinSysPath)
+C:\WINNT\system32\MSHFLXGD.OCX=$(WinSysPath)
+C:\WINNT\system32\COMCT332.OCX=$(WinSysPath)
+C:\WINNT\system32\MSCOMM32.OCX=$(WinSysPath)
+C:\WINNT\system32\FM20.DLL=$(WinSysPath)
+C:\WINNT\system32\MSDATGRD.OCX=$(WinSysPath)
+C:\WINNT\system32\MSADODC.OCX=$(WinSysPath)
+C:\WINNT\system32\MSDATREP.OCX=$(WinSysPath)
+C:\WINNT\system32\COMCTL32.OCX=$(WinSysPath)
+C:\WINNT\system32\MSMASK32.OCX=$(WinSysPath)
+C:\Data\Odyssey\Common\ctl\SecUserPrivs\SecUserPrivs.ocx=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Data\Odyssey\BEV2\Common\ctl\SecUserPrivs\SecUserPrivs.ocx=$(WinSysPath)
+N:\Development\Odyssey System Source\odysseyAdmin.exe=$(AppPath)
+C:\Program Files\Odyssey\Aclient.dll=$(WinSysPath)
+C:\Program Files\Odyssey\AShop.dll=$(WinSysPath)
+C:\Program Files\Odyssey\ISHF_Ex.tlb=$(WinSysPath)
+C:\Program Files\Odyssey\vbalFlBr6.dll=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSACC8.OLB=$(WinSysPath)
+C:\Program Files\Odyssey\fieldSelect.ocx=$(WinSysPath)
+C:\WINNT\system32\MSCAL.OCX=$(WinSysPath)
+C:\Program Files\Odyssey\SecUserPrivs.ocx=$(WinSysPath)
+
+[Package|Odyssey Setup Package|Configure Shared Files]
+Applicable=Yes
+C:\Data\Odyssey\BEV2\odysseyAdmin.exe=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+N:\Development\Odyssey System Source\odysseyAdmin.exe=No
+
+[Package|Odyssey Setup Package|Distribution]
+Type=single
+Size=
+Title=OdysseyAdmin
+
+[Package|Odyssey Setup Package|IconGroups]
+Group0=Odyssey
+PrivateGroup0=-1
+Parent0=$(Programs)
+
+[Package|Odyssey Setup Package|Odyssey]
+Icon1=odysseyAdmin.exe
+Title1=Odyssey
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Odyssey Setup Package|Package]
+PackageFolder=C:\Data\Odyssey\BEV2\Package
+ProjectFolder=\\hamdc3\odyssey$\Development\Odyssey System Source\odysseyAdmin\Prerelease.2.0.43
+ServerSideCab=
+File1=C:\Data\Odyssey\BEV2\Package\setup.exe
+File2=C:\Data\Odyssey\BEV2\Package\Setup.Lst
+File3=C:\Data\Odyssey\BEV2\Package\odysseyAdmin.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz

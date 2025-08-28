@@ -1,0 +1,1436 @@
+VERSION 5.00
+Object = "{20C62CAE-15DA-101B-B9A8-444553540000}#1.1#0"; "msmapi32.ocx"
+Object = "{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}#2.0#0"; "MSCOMCTL.OCX"
+Begin VB.Form frmMessage 
+   BorderStyle     =   3  'Fixed Dialog
+   Caption         =   "Messages"
+   ClientHeight    =   6285
+   ClientLeft      =   45
+   ClientTop       =   615
+   ClientWidth     =   10050
+   Icon            =   "frmMessage.frx":0000
+   LinkTopic       =   "Form1"
+   MaxButton       =   0   'False
+   MinButton       =   0   'False
+   ScaleHeight     =   6285
+   ScaleWidth      =   10050
+   ShowInTaskbar   =   0   'False
+   Begin MSComctlLib.ListView lstMsg 
+      Height          =   2775
+      Left            =   2160
+      TabIndex        =   9
+      Top             =   360
+      Width           =   7815
+      _ExtentX        =   13785
+      _ExtentY        =   4895
+      View            =   3
+      LabelWrap       =   -1  'True
+      HideSelection   =   0   'False
+      FullRowSelect   =   -1  'True
+      _Version        =   393217
+      Icons           =   "img1"
+      SmallIcons      =   "img1"
+      ForeColor       =   -2147483640
+      BackColor       =   -2147483643
+      BorderStyle     =   1
+      Appearance      =   1
+      NumItems        =   0
+   End
+   Begin MSComctlLib.ImageList img1 
+      Left            =   6960
+      Top             =   0
+      _ExtentX        =   1005
+      _ExtentY        =   1005
+      BackColor       =   -2147483643
+      ImageWidth      =   16
+      ImageHeight     =   16
+      MaskColor       =   12632256
+      _Version        =   393216
+      BeginProperty Images {2C247F25-8591-11D1-B16A-00C0F0283628} 
+         NumListImages   =   1
+         BeginProperty ListImage1 {2C247F27-8591-11D1-B16A-00C0F0283628} 
+            Picture         =   "frmMessage.frx":000C
+            Key             =   "attach"
+         EndProperty
+      EndProperty
+   End
+   Begin MSComctlLib.TreeView trvMessage 
+      Height          =   4335
+      Left            =   120
+      TabIndex        =   8
+      Top             =   360
+      Width           =   1935
+      _ExtentX        =   3413
+      _ExtentY        =   7646
+      _Version        =   393217
+      HideSelection   =   0   'False
+      Indentation     =   88
+      Style           =   3
+      ImageList       =   "img2"
+      Appearance      =   1
+   End
+   Begin VB.PictureBox Picture1 
+      Align           =   2  'Align Bottom
+      BorderStyle     =   0  'None
+      Height          =   615
+      Left            =   0
+      ScaleHeight     =   615
+      ScaleWidth      =   10050
+      TabIndex        =   3
+      Top             =   5670
+      Width           =   10050
+      Begin VB.CommandButton btnsel 
+         Caption         =   "Close"
+         Height          =   375
+         Index           =   7
+         Left            =   8520
+         Style           =   1  'Graphical
+         TabIndex        =   4
+         Top             =   120
+         Width           =   1335
+      End
+      Begin VB.Label lbl 
+         Caption         =   "Key for Ref #:  B = Res   P = Pkg   T = Tour Series"
+         Height          =   255
+         Index           =   2
+         Left            =   2160
+         TabIndex        =   7
+         Top             =   240
+         Width           =   3735
+      End
+      Begin VB.Line Line1 
+         BorderColor     =   &H00808080&
+         Index           =   3
+         X1              =   840
+         X2              =   10800
+         Y1              =   0
+         Y2              =   0
+      End
+      Begin VB.Line Line1 
+         BorderColor     =   &H80000005&
+         Index           =   2
+         X1              =   0
+         X2              =   10080
+         Y1              =   15
+         Y2              =   15
+      End
+   End
+   Begin VB.CommandButton btnAttach 
+      Caption         =   "View ..."
+      Height          =   255
+      Left            =   120
+      TabIndex        =   5
+      Top             =   5400
+      Width           =   1815
+   End
+   Begin VB.TextBox txtItem 
+      BackColor       =   &H00FFFFFF&
+      Height          =   2295
+      Index           =   0
+      Left            =   2160
+      MultiLine       =   -1  'True
+      ScrollBars      =   2  'Vertical
+      TabIndex        =   2
+      Top             =   3240
+      Width           =   7815
+   End
+   Begin MSMAPI.MAPIMessages MAPIMessages1 
+      Left            =   8160
+      Top             =   0
+      _ExtentX        =   1005
+      _ExtentY        =   1005
+      _Version        =   393216
+      AddressEditFieldCount=   1
+      AddressModifiable=   -1  'True
+      AddressResolveUI=   -1  'True
+      FetchSorted     =   0   'False
+      FetchUnreadOnly =   0   'False
+   End
+   Begin MSMAPI.MAPISession MAPISession1 
+      Left            =   7560
+      Top             =   0
+      _ExtentX        =   1005
+      _ExtentY        =   1005
+      _Version        =   393216
+      DownloadMail    =   -1  'True
+      LogonUI         =   -1  'True
+      NewSession      =   0   'False
+   End
+   Begin MSComctlLib.ImageList img2 
+      Left            =   6360
+      Top             =   0
+      _ExtentX        =   1005
+      _ExtentY        =   1005
+      BackColor       =   -2147483643
+      ImageWidth      =   16
+      ImageHeight     =   16
+      MaskColor       =   12632256
+      _Version        =   393216
+      BeginProperty Images {2C247F25-8591-11D1-B16A-00C0F0283628} 
+         NumListImages   =   4
+         BeginProperty ListImage1 {2C247F27-8591-11D1-B16A-00C0F0283628} 
+            Picture         =   "frmMessage.frx":0460
+            Key             =   "pending"
+         EndProperty
+         BeginProperty ListImage2 {2C247F27-8591-11D1-B16A-00C0F0283628} 
+            Picture         =   "frmMessage.frx":08B4
+            Key             =   "sent"
+         EndProperty
+         BeginProperty ListImage3 {2C247F27-8591-11D1-B16A-00C0F0283628} 
+            Picture         =   "frmMessage.frx":0D08
+            Key             =   "received"
+         EndProperty
+         BeginProperty ListImage4 {2C247F27-8591-11D1-B16A-00C0F0283628} 
+            Picture         =   "frmMessage.frx":115C
+            Key             =   "trip"
+         EndProperty
+      EndProperty
+   End
+   Begin VB.Line Line1 
+      BorderColor     =   &H80000005&
+      Index           =   1
+      X1              =   0
+      X2              =   9960
+      Y1              =   15
+      Y2              =   15
+   End
+   Begin VB.Line Line1 
+      BorderColor     =   &H00808080&
+      Index           =   0
+      X1              =   0
+      X2              =   9960
+      Y1              =   0
+      Y2              =   0
+   End
+   Begin VB.Label lblAttach 
+      ForeColor       =   &H00FF0000&
+      Height          =   255
+      Left            =   120
+      TabIndex        =   6
+      Top             =   4920
+      Width           =   1815
+   End
+   Begin VB.Label lbl 
+      Caption         =   "List of Messages:"
+      Height          =   255
+      Index           =   1
+      Left            =   2160
+      TabIndex        =   1
+      Top             =   120
+      Width           =   1335
+   End
+   Begin VB.Label lbl 
+      Caption         =   "Message Type:"
+      Height          =   255
+      Index           =   0
+      Left            =   120
+      TabIndex        =   0
+      Top             =   120
+      Width           =   1095
+   End
+   Begin VB.Menu mnu 
+      Caption         =   "&File"
+      Index           =   0
+      Begin VB.Menu flemnu 
+         Caption         =   "&Open Messages"
+         Index           =   0
+         Begin VB.Menu opmmnu 
+            Caption         =   "&Reservation"
+            Index           =   0
+         End
+         Begin VB.Menu opmmnu 
+            Caption         =   "&Packages"
+            Index           =   1
+         End
+         Begin VB.Menu opmmnu 
+            Caption         =   "&Tour Series"
+            Index           =   2
+         End
+         Begin VB.Menu opmmnu 
+            Caption         =   "&Supplier"
+            Index           =   3
+         End
+      End
+      Begin VB.Menu flemnu 
+         Caption         =   "-"
+         Index           =   1
+      End
+      Begin VB.Menu flemnu 
+         Caption         =   "Close &Messages"
+         Index           =   2
+      End
+      Begin VB.Menu flemnu 
+         Caption         =   "-"
+         Index           =   3
+      End
+      Begin VB.Menu flemnu 
+         Caption         =   "&Send Message"
+         Index           =   4
+      End
+      Begin VB.Menu flemnu 
+         Caption         =   "&Receive Messages"
+         Index           =   5
+      End
+      Begin VB.Menu flemnu 
+         Caption         =   "-"
+         Index           =   6
+      End
+      Begin VB.Menu flemnu 
+         Caption         =   "&Close"
+         Index           =   7
+      End
+   End
+   Begin VB.Menu mnu 
+      Caption         =   "&Options"
+      Index           =   1
+      Begin VB.Menu optmnu 
+         Caption         =   "Add &Message "
+         Index           =   0
+         Begin VB.Menu msgmnu 
+            Caption         =   "Add &Incoming Message ..."
+            Index           =   0
+         End
+         Begin VB.Menu msgmnu 
+            Caption         =   "Add &Outgoing Message ..."
+            Index           =   1
+         End
+      End
+      Begin VB.Menu optmnu 
+         Caption         =   "&Delete Message"
+         Index           =   1
+      End
+      Begin VB.Menu optmnu 
+         Caption         =   "&Modify Message ..."
+         Index           =   2
+      End
+      Begin VB.Menu optmnu 
+         Caption         =   "-"
+         Index           =   3
+      End
+      Begin VB.Menu optmnu 
+         Caption         =   "&View Attachment ..."
+         Index           =   4
+      End
+      Begin VB.Menu optmnu 
+         Caption         =   "-"
+         Index           =   5
+      End
+      Begin VB.Menu optmnu 
+         Caption         =   "&Generate Request Messages"
+         Index           =   6
+      End
+      Begin VB.Menu optmnu 
+         Caption         =   "Generate &Rooming Lists"
+         Index           =   7
+      End
+      Begin VB.Menu optmnu 
+         Caption         =   "Generate &Transfer Messages"
+         Index           =   8
+      End
+      Begin VB.Menu optmnu 
+         Caption         =   "Generate &Miscellaneous Messages"
+         Index           =   9
+      End
+      Begin VB.Menu optmnu 
+         Caption         =   "-"
+         Index           =   10
+      End
+      Begin VB.Menu optmnu 
+         Caption         =   "Tag As &Active"
+         Index           =   11
+      End
+   End
+   Begin VB.Menu mnu 
+      Caption         =   "&Help"
+      Index           =   2
+      Begin VB.Menu hlpmnu 
+         Caption         =   "&Contents "
+         Index           =   0
+      End
+      Begin VB.Menu hlpmnu 
+         Caption         =   "-"
+         Index           =   1
+      End
+      Begin VB.Menu hlpmnu 
+         Caption         =   "&About ..."
+         Index           =   2
+      End
+   End
+End
+Attribute VB_Name = "frmMessage"
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = False
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Explicit
+
+Dim Loading As Integer
+Dim bToggle As Boolean
+Dim mesNode As MSComctlLib.Node
+Dim tripNode As MSComctlLib.Node
+
+Const title = "Messages"
+
+Function StartDoc(DocName As String) As Long
+Dim Scr_hDC As Long
+Dim Msg As String
+      
+Const SE_ERR_FNF = 2&
+Const SE_ERR_PNF = 3&
+Const SE_ERR_ACCESSDENIED = 5&
+Const SE_ERR_OOM = 8&
+Const SE_ERR_DLLNOTFOUND = 32&
+Const SE_ERR_SHARE = 26&
+Const SE_ERR_ASSOCINCOMPLETE = 27&
+Const SE_ERR_DDETIMEOUT = 28&
+Const SE_ERR_DDEFAIL = 29&
+Const SE_ERR_DDEBUSY = 30&
+Const SE_ERR_NOASSOC = 31&
+Const ERROR_BAD_FORMAT = 11&
+Const SW_SHOWNORMAL = 1
+ 
+    Scr_hDC = GetDesktopWindow()
+    StartDoc = ShellExecute(Scr_hDC, "Open", DocName, "", "C:\", SW_SHOWNORMAL)
+    Do While StartDoc = 0
+        DoEvents
+        SetMousePointer vb6Default
+    Loop
+        
+    If StartDoc <= 32 Then              'There was an error
+        Select Case StartDoc
+        Case SE_ERR_FNF
+            Msg = "File not found"
+        Case SE_ERR_PNF
+            Msg = "Path not found"
+        Case SE_ERR_ACCESSDENIED
+            Msg = "Access denied"
+        Case SE_ERR_OOM
+            Msg = "Out of memory"
+        Case SE_ERR_DLLNOTFOUND
+            Msg = "DLL not found"
+        Case SE_ERR_SHARE
+            Msg = "A sharing violation occurred"
+        Case SE_ERR_ASSOCINCOMPLETE
+            Msg = "Incomplete or invalid file association"
+        Case SE_ERR_DDETIMEOUT
+            Msg = "DDE Time out"
+        Case SE_ERR_DDEFAIL
+            Msg = "DDE transaction failed"
+        Case SE_ERR_DDEBUSY
+            Msg = "DDE busy"
+        Case SE_ERR_NOASSOC
+            Msg = "No association for file extension"
+        Case ERROR_BAD_FORMAT
+            Msg = "Invalid EXE file or error in EXE image"
+        Case Else
+            Msg = "Unknown error"
+        End Select
+        Call MsgBox(Msg, vbExclamation, "Error")
+    End If
+ 
+End Function
+
+Private Sub btnAttach_Click()
+
+    Call optmnu_Click(4)
+    
+End Sub
+
+Private Sub btnsel_Click(Index As Integer)
+
+    Call flemnu_Click(Index)
+    
+End Sub
+
+Private Sub flemnu_Click(Index As Integer)
+Dim txtSQL$
+Dim i       As Integer
+Dim Name$
+Dim fax_no  As String
+Dim sent    As Boolean
+Dim eNm     As Long
+Dim eTxt    As String
+    Select Case Index
+    Case 0:     'Open Messages
+        
+    Case 1:     'Dash
+    
+    Case 2:     'Close Messages
+        If trvMessage.SelectedItem Is Nothing Then Exit Sub
+        
+        If trvMessage.SelectedItem.Index > 4 Then
+            If InStr(1, trvMessage.SelectedItem.Key, "O") > 0 Or InStr(1, trvMessage.SelectedItem.Key, "Se") > 0 Or InStr(1, trvMessage.SelectedItem.Key, "R") > 0 Then
+                trvMessage.Nodes.Remove (trvMessage.SelectedItem.Parent.Index)
+            Else
+                trvMessage.Nodes.Remove (trvMessage.SelectedItem.Index)
+            End If
+        Else
+            Call MsgBox("Active Messages can not be deleted.", vbCritical, GetAppTitle)
+            Exit Sub
+        End If
+        
+    Case 3:     'Dash
+    
+    Case 4:     'Send Message
+        If lstMsg.SelectedItem Is Nothing Then Exit Sub
+        If InStr(1, trvMessage.SelectedItem.Key, "O") > 0 Or InStr(1, trvMessage.SelectedItem.Key, "Se") > 0 Or InStr(1, trvMessage.SelectedItem.Key, "R") > 0 Then
+            
+            On Error GoTo msgerr
+            
+            sent = False
+            'If Right$(trvMessage.SelectedItem.key, 2) = "S" Then
+            If InStr(2, trvMessage.SelectedItem.Key, "Se") > 0 Then
+                If MsgBox("This message has already been sent.  Would you like to send it again?", vbYesNo, GetAppTitle) = vbNo Then Exit Sub
+                sent = True
+            End If
+            
+            txtSQL$ = "SELECT message_subject, message_content, email, name, attachment_name FROM message_view WHERE trip_id= " & Me.Tag & " AND message_id= " & Format(Right$(lstMsg.SelectedItem.Key, Len(lstMsg.SelectedItem.Key) - 1))
+            If ATTEMPT(0, QUERY, txtSQL$, True) > 0 Then
+                SetMousePointer vb6Hourglass
+                With MAPISession1
+                    .DownLoadMail = False
+                    .UserName = gUSRID
+                    .Password = ""
+                    .SignOn
+                End With
+                With MAPIMessages1
+                    .SessionID = MAPISession1.SessionID
+                    .Compose
+                    .MsgSubject = Format(RECSET(0).Fields(0).Value)
+                    If Not vb6IsNull(RECSET(0).Fields(1).Value) Then
+                        .MsgNoteText = RECSET(0).Fields(1).Value
+                    End If
+                    .RecipIndex = 0
+                    If Right$(trvMessage.SelectedItem.Key, 1) = "R" Then
+                        .RecipDisplayName = "Enter Recipient"
+                    Else
+                        .RecipDisplayName = Format(RECSET(0).Fields(2).Value)
+                        .RecipAddress = Format(RECSET(0).Fields(2).Value)
+                    End If
+                    If Len(Trim$(RECSET(0)("attachment_name"))) > 0 Then
+                        If Len(Dir(gATTACHDIR & RECSET(0)("attachment_name"))) > 0 Then
+                            .AttachmentIndex = 0
+                            .AttachmentPathName = gATTACHDIR & RECSET(0)("attachment_name")
+                        End If
+                    End If
+                    .AddressResolveUI = False
+                    If UCase(Left$(.RecipAddress, 5)) = "SMTP:" Then
+                        .RecipAddress = Right$(.RecipAddress, Len(.RecipAddress) - 5)
+                        .RecipDisplayName = .RecipAddress
+                        .msgtype = "SMTP"
+                        .ResolveName
+                    End If
+                    .Send True
+                End With
+                MAPISession1.SignOff
+                If Right$(trvMessage.SelectedItem.Key, 1) <> "R" Then
+                    If sent = True Then
+                        txtSQL$ = "INSERT message (trip_id, supplier_id, message_type, message_status, usr_id, message_subject, message_content, creation_date, message_code, attachment_name, recipient_name, recipient_address, message_source) "
+                        txtSQL$ = txtSQL$ & "(SELECT trip_id,  supplier_id, message_type, message_status, usr_id, message_subject, message_content, creation_date, message_code, attachment_name, recipient_name, recipient_address, message_source "
+                        txtSQL$ = txtSQL$ & " FROM message where  message_id= " & Format(Right$(lstMsg.SelectedItem.Key, Len(lstMsg.SelectedItem.Key) - 1)) & ")"
+                        txtSQL$ = txtSQL$ & "; UPDATE message SET date_sent = getdate(), message_status = 'Sent', usr_id = '" & gUSRID & "'  WHERE message_id= (select max(message_id)from message)"
+                    Else
+                        txtSQL$ = "UPDATE message SET date_sent = getdate(), message_status = 'Sent', usr_id = '" & gUSRID & "' WHERE message_id= " & Format(Right$(lstMsg.SelectedItem.Key, Len(lstMsg.SelectedItem.Key) - 1))
+                    End If
+                    If ATTEMPT(0, TRANSACTION, txtSQL$, False) >= 0 Then
+                        Call trvMessage_NodeClick(trvMessage.SelectedItem)
+                    End If
+                End If
+            End If
+        End If
+            SetMousePointer vb6Default
+        
+    Case 5:     'Receive Messages
+        gMODIFY = False
+        gCHANGE = False
+        LoadVBForm frmMsgIn
+        frmMsgIn.lbl(0).Tag = lbl(0).Tag
+        frmMsgIn.Tag = 0
+        frmMsgIn.Show vbModal
+        If gCHANGE Then
+            Call trvMessage_NodeClick(trvMessage.SelectedItem)
+        End If
+        LV_DateCol = 4  'date is 4th column
+        
+    Case 4:     'Dash
+    
+    Case 7:     'Close
+        Unload Me
+        Exit Sub
+        
+    End Select
+
+msgerr:
+    If Err Then
+        MsgBox ("The message was not sent." & MAPIMessages1.RecipAddress)
+         SetMousePointer vb6Default
+         If MAPISession1.SessionID > 0 Then
+            MAPISession1.SignOff
+         End If
+        Exit Sub
+    End If
+    SetMousePointer vb6Default
+            
+End Sub
+
+Private Sub Form_Activate()
+Dim tmpNode As MSComctlLib.Node
+Const uAccess = "RES,PWR,OPS,PDEV,GRPS,YLD,ISYS"
+    
+    If fCheckSec(uAccess, gSECCode) = 0 Then
+        Unload Me
+        Exit Sub
+    End If
+
+    
+    If Loading Then
+        trvMessage.Nodes.clear
+        Set tripNode = trvMessage.Nodes.Add(, , "B0", "Active Messages", "trip", "trip")
+        tripNode.Expanded = True
+        Set tmpNode = tripNode
+        
+        Set mesNode = trvMessage.Nodes.Add(tmpNode, tvwChild, tripNode.Key & "O", "Outgoing", "pending", "pending")
+        Set mesNode = trvMessage.Nodes.Add(tmpNode, tvwChild, tripNode.Key & "S", "Sent", "sent", "sent")
+        Set mesNode = trvMessage.Nodes.Add(tmpNode, tvwChild, tripNode.Key & "R", "Received", "received", "received")
+        
+        trvMessage.SelectedItem = trvMessage.Nodes.item(2)
+                
+        If Len(lbl(0).Tag) > 0 Then
+            Select Case lbl(0).Tag
+            Case "B":   'FIT Reservations
+                If Val(Me.Tag) <= 0 Then
+                    Me.Caption = title
+                Else
+                    Me.Caption = title & " Reservation [#" & Me.Tag & "]"
+                    mnu(1).enabled = True
+                End If
+           
+            Case "G":   'Group Reservations
+                If Val(Me.Tag) <= 0 Then
+                    Me.Caption = title
+                Else
+                    Me.Caption = title & " Reservation [#" & Me.Tag & "]"
+                    mnu(1).enabled = True
+                    Call openMsg("B", Me.Tag, "Res")
+                End If
+                lbl(0).Tag = "B"
+                
+            Case "P":       'Package
+                optmnu(6).enabled = False
+                If Val(Me.Tag) <= 0 Then
+                    Me.Caption = title
+                Else
+                    Me.Caption = title & " Package [#" & Me.Tag & "]"
+                    mnu(1).enabled = True
+                End If
+                flemnu(0).enabled = False
+                Call openMsg("P", Me.Tag, "Pkg")
+                
+            Case "T":       'Tour
+                optmnu(6).enabled = False
+                If Val(Me.Tag) <= 0 Then
+                    Me.Caption = title
+                Else
+                    Me.Caption = title & "Tour [#" & Me.Tag & "]"
+                    mnu(1).enabled = True
+                End If
+                If Val(Me.Tag) > 0 Then
+                    Call openMsg("T", Me.Tag, "TS")
+                End If
+                        
+            End Select
+        End If
+        Loading = False
+        SetMousePointer vb6Default
+    End If
+    
+End Sub
+
+Private Sub Form_Load()
+Dim clp1$, clp2$
+
+    SetMousePointer vb6Hourglass
+    Call PositionForm(Me, Screen.ActiveForm, 200, 200)
+
+    Loading = True
+
+    Me.Tag = 0
+
+    clp1$ = "From" & vbTab & "Subject" & vbTab & "Received"
+    clp2$ = "To" & vbTab & "Date" & vbTab & "Sent"
+    
+    lstMsg.View = lvwReport
+    LV_Order = 1    'Set default to ascending
+    LV_DateCol = 4  'date is 4th column
+    
+End Sub
+
+Private Sub hlpmnu_Click(Index As Integer)
+
+    Call ShowHelp(Index)
+    
+End Sub
+
+Private Sub lstMsg_BeforeLabelEdit(Cancel As Integer)
+
+    Cancel = True
+    
+End Sub
+
+Private Sub lstMsg_ColumnClick(ByVal ColumnHeader As MSComctlLib.ColumnHeader)
+Dim strName As String
+Dim dDate As Date
+Dim lngItem As Long
+
+    'Handle User click on column header
+    If ColumnHeader.Index <> 5 Then 'User clicked on Name header
+        lstMsg.Sorted = True        'Use default sorting to sort the
+        lstMsg.SortKey = 0          'items in the list
+        lstMsg.SortKey = ColumnHeader.SubItemIndex
+        If lstMsg.SortOrder = lvwAscending Then
+            lstMsg.SortOrder = lvwDescending
+        Else
+            lstMsg.SortOrder = lvwAscending
+        End If
+    Else
+        lstMsg.Sorted = False       'User clicked on the Date header
+                                    'Use our sort routine to sort
+                                    'by date
+        SendMessage lstMsg.hWnd, LVM_SORTITEMS, lstMsg.hWnd, AddressOf CompareDates
+        
+        'Refresh the ListView before writing the data
+        lstMsg.Refresh
+        
+        'Loop through the items in the List to print them out in
+        'sorted order.
+        'NOTE: You are looping through the ListView control because when _
+        'sorting by date the ListItems collection won't be sorted.
+        For lngItem = 0 To lstMsg.ListItems.Count - 1
+            ListView_GetListItem lngItem, lstMsg.hWnd, strName, dDate
+        Next
+        If LV_Order = 1 Then
+            LV_Order = 2
+        Else
+            LV_Order = 1
+        End If
+    End If
+    
+End Sub
+
+Private Sub lstMsg_DblClick()
+
+    Call optmnu_Click(2)
+    
+End Sub
+
+Private Sub lstMsg_ItemClick(ByVal item As MSComctlLib.ListItem)
+Dim txtSQL$
+
+    'MsgBox item.key
+    'MsgBox lstMsg.SelectedItem.key
+    
+    txtItem(0).Text = ""
+    btnAttach.Visible = False
+    lblAttach.Caption = ""
+    btnAttach.Tag = ""
+        
+    txtSQL$ = "SELECT message_content, attachment_name, trip_id FROM message WHERE message_id = " & Right$(lstMsg.SelectedItem.Key, Len(lstMsg.SelectedItem.Key) - 1)
+    If ATTEMPT(0, QUERY, txtSQL$, True) > 0 Then
+        If Not vb6IsNull(RECSET(0).Fields(0).Value) Then
+            txtItem(0).Text = RECSET(0).Fields(0).Value
+        Else
+            txtItem(0).Text = ""
+        End If
+        If Len(RECSET(0).Fields(1).Value) > 1 Then
+            btnAttach.Visible = True
+            lblAttach.Caption = "Attachment: " & RECSET(0).Fields(1).Value
+            btnAttach.Tag = RECSET(0).Fields(1).Value
+        End If
+        If Me.Tag = 0 Then
+            Me.Tag = RECSET(0)("trip_id")
+        End If
+    End If
+    
+End Sub
+
+Private Sub lstMsg_KeyDown(KeyCode As Integer, Shift As Integer)
+
+    If KeyCode = vbKeyDelete Then
+        Call optmnu_Click(1)
+    End If
+    
+End Sub
+
+Private Sub lstMsg_MouseDown(Button As Integer, Shift As Integer, x As Single, Y As Single)
+
+    If Button = vbRightButton Then
+        lstMsg.SelectedItem = lstMsg.HitTest(x, Y)
+        PopupMenu mnu(1)
+    End If
+    
+End Sub
+
+Private Sub msgmnu_Click(Index As Integer)
+            
+    Select Case Index
+    Case 0:     ' Incoming Message
+        gMODIFY = False
+        gCHANGE = False
+        LoadVBForm frmMsgIn
+        frmMsgIn.Caption = "Add Incoming " & Me.Caption
+        frmMsgIn.lbl(0).Tag = lbl(0).Tag
+        frmMsgIn.Tag = Me.Tag
+        frmMsgIn.Show vbModal
+        If gCHANGE Then
+            Call trvMessage_NodeClick(trvMessage.SelectedItem)
+        End If
+        LV_DateCol = 4  'date is 4th column
+        
+    Case 1:     ' Outgoing Message
+        gMODIFY = False
+        LoadVBForm frmAddMessage
+        frmAddMessage.Caption = "Add Outgoing " & Me.Caption
+        frmAddMessage.lbl(0).Tag = lbl(0).Tag
+        frmAddMessage.Tag = Me.Tag
+        frmAddMessage.Show vbModal
+        If gCHANGE Then
+            Call trvMessage_NodeClick(trvMessage.SelectedItem)
+        End If
+        
+    End Select
+    
+End Sub
+
+Private Sub opmmnu_Click(Index As Integer)
+Dim txt$, Key$, rcom$, abr$
+
+    Select Case Index
+    Case 0:     'Reservations
+        txt$ = "Reservation"
+        abr$ = "Res"
+        Key$ = "B"
+        
+    Case 1:     'Packages
+        txt$ = "Package"
+        abr$ = "Pkg"
+        Key$ = "P"
+        
+    Case 2:     'Tour Series
+        txt$ = "Tour Series"
+        abr$ = "TS"
+        Key$ = "T"
+        
+    Case 3:     'Supplier
+        txt$ = "Supplier"
+        abr$ = "Sup"
+        Key$ = "S"
+        
+    End Select
+    On Error GoTo dropErr
+    rcom$ = InputBox("Enter " & txt$ & " Number:", "Open " & txt$ & " Messages", "")
+    If rcom$ <> "" Then
+        If Not IsNumeric(rcom$) Then
+            Call MsgBox("Not a Valid " & txt$ & " Number.  " & txt$ & " numbers must be numeric.", vbOKOnly, "Notice...")
+            Exit Sub
+        End If
+        
+        mnu(1).enabled = True
+        Call openMsg(Key$, rcom$, abr$)
+    End If
+    Exit Sub
+    
+dropErr:
+    If Err.Number = 35602 Then
+        MsgBox txt$ & " #" & rcom$ & " has already been added.", vbExclamation, GetAppTitle
+    End If
+    
+End Sub
+
+Private Sub openMsg(ByVal Key As String, rcom As String, abr As String)
+Dim tmpNode As MSComctlLib.Node
+
+    Set tripNode = trvMessage.Nodes.Add(, , Key & rcom, abr & " #" & rcom, "trip", "trip")
+    tripNode.Expanded = True
+    Set tmpNode = tripNode
+
+    Set mesNode = trvMessage.Nodes.Add(tmpNode, tvwChild, tripNode.Key & "O", "Outgoing", "pending", "pending")
+    Set mesNode = trvMessage.Nodes.Add(tmpNode, tvwChild, tripNode.Key & "Se", "Sent", "sent", "sent")
+    Set mesNode = trvMessage.Nodes.Add(tmpNode, tvwChild, tripNode.Key & "R", "Received", "received", "received")
+    Set mesNode = trvMessage.Nodes.Add(tmpNode, tvwChild, tripNode.Key & "ss", "", "", "")
+    trvMessage.SelectedItem = trvMessage.Nodes.item(trvMessage.Nodes.Count - 2)
+    Call trvMessage_NodeClick(trvMessage.SelectedItem)
+
+End Sub
+
+Private Sub optmnu_Click(Index As Integer)
+Dim i As Integer
+Dim flt$, dte$
+Dim rval&
+Dim txtSQL$
+Dim r As Long
+
+    Select Case Index
+    Case 0:   'add message
+
+    Case 1:   'delete row
+        If lstMsg.SelectedItem Is Nothing Then Exit Sub
+        
+        If MsgBox("Are you absolutely sure you want to DELETE this message?", vbYesNo, "Confirm") = vbNo Then Exit Sub
+    
+        txtSQL$ = "SELECT attachment_name FROM message WHERE message_id = " & Format(Right$(lstMsg.SelectedItem.Key, Len(lstMsg.SelectedItem.Key) - 1))
+        If ATTEMPT(0, QUERY, txtSQL$, True) > 0 Then
+            If Len(RECSET(0).Fields(0).Value) > 1 Then
+                If Len(Dir(gATTACHDIR & RECSET(0).Fields(0).Value)) > 1 Then
+                    Kill gATTACHDIR & RECSET(0).Fields(0).Value
+                End If
+            End If
+        End If
+        txtSQL$ = "DELETE FROM message WHERE message_id = " & Format(Right$(lstMsg.SelectedItem.Key, Len(lstMsg.SelectedItem.Key) - 1))
+        If ATTEMPT(0, TRANSACTION, txtSQL$, False) < 0 Then Exit Sub
+        Call trvMessage_NodeClick(trvMessage.SelectedItem)
+        
+    Case 2:   'gMODIFY row
+        If lstMsg.SelectedItem Is Nothing Then Exit Sub
+        
+        txtSQL$ = "SELECT trip_id, message_code, message_status FROM message WHERE message_id = " & Format(Right$(lstMsg.SelectedItem.Key, Len(lstMsg.SelectedItem.Key) - 1))
+        If ATTEMPT(0, QUERY, txtSQL$, True) > 0 Then
+            gMODIFY = True
+            LoadVBForm frmAddMessage
+            
+            'assign id's for trip and pax
+            If Me.Tag = 0 Then
+                frmAddMessage.Tag = RECSET(0)("trip_id")  'trip_id
+            Else
+                Me.Tag = RECSET(0)("trip_id")
+                frmAddMessage.Tag = Me.Tag  'trip_id
+            End If
+            frmAddMessage.lbl(0).Tag = lbl(0).Tag
+            frmAddMessage.lbl(1).Tag = Format(Right$(lstMsg.SelectedItem.Key, Len(lstMsg.SelectedItem.Key) - 1))   'message_id
+            frmAddMessage.lbl(2).Tag = RECSET(0)("message_status")
+            frmAddMessage.btnsel(0).Tag = RECSET(0)("message_code")
+            frmAddMessage.Caption = "Modify " & Me.Caption
+            frmAddMessage.Show vbModal  'modal
+            If gCHANGE Then
+                Call trvMessage_NodeClick(trvMessage.SelectedItem)
+            End If
+        End If
+    Case 3:     'Dash
+    
+    Case 4:     'View Attachment
+        If lstMsg.SelectedItem Is Nothing Then Exit Sub
+        
+        SetMousePointer vb6Hourglass
+        r = StartDoc(gATTACHDIR & btnAttach.Tag)
+        SetMousePointer vb6Default
+        
+    Case 5:     'Dash
+    
+    Case 6:     'Generate Request Messages
+        If Left$(trvMessage.SelectedItem.Key, 1) = "B" And trvMessage.SelectedItem.Index > 4 Then
+            Call createMsg
+        Else
+            Call MsgBox("Request messages can only be done on Reservation Messages.", vbExclamation, GetAppTitle)
+            SetMousePointer vb6Default
+            Exit Sub
+        End If
+        
+    Case 7:     'Generate Rooming Lists
+        LoadVBForm frmRooming
+'        frmRooming.lbl(0).Tag = 1
+        frmRooming.Show vbModal
+        Unload frmRooming
+        
+    Case 8:     'Generate Transfer Messages
+        frmGenTransfer.Show vbModal
+        
+    Case 9:     'Generate Transfer Messages
+        frmGenMisc.Show vbModal
+        
+    Case 11:     'Active Message Tag
+        If lstMsg.SelectedItem Is Nothing Then Exit Sub
+        
+        If InStr(1, trvMessage.SelectedItem.Key, "O") > 0 Or InStr(1, trvMessage.SelectedItem.Key, "Se") > 0 Or InStr(1, trvMessage.SelectedItem.Key, "R") > 0 Then
+            If trvMessage.SelectedItem.Index <= 4 Then
+                txtSQL$ = "UPDATE message SET message_type = '' WHERE message_id = " & Format(Right$(lstMsg.SelectedItem.Key, Len(lstMsg.SelectedItem.Key) - 1))
+                If ATTEMPT(0, TRANSACTION, txtSQL$, False) > 0 Then
+                    Call MsgBox("Message is no longer active.", vbOKOnly, "Success")
+                    Call trvMessage_NodeClick(trvMessage.SelectedItem)
+                End If
+            Else
+                txtSQL$ = "UPDATE message SET message_type = 'O' WHERE message_id = " & Format(Right$(lstMsg.SelectedItem.Key, Len(lstMsg.SelectedItem.Key) - 1))
+                If ATTEMPT(0, TRANSACTION, txtSQL$, False) > 0 Then
+                    Call MsgBox("Message has been tagged Active.", vbOKOnly, "Success")
+                End If
+            End If
+        End If
+        
+    End Select
+
+End Sub
+
+Private Sub trvMessage_BeforeLabelEdit(Cancel As Integer)
+
+    Cancel = True
+    
+End Sub
+
+Private Sub trvMessage_KeyDown(KeyCode As Integer, Shift As Integer)
+
+    If trvMessage.SelectedItem Is Nothing Then Exit Sub
+    If KeyCode = vbKeyDelete Then
+        Call flemnu_Click(2)
+    End If
+    
+End Sub
+
+Private Sub trvMessage_MouseDown(Button As Integer, Shift As Integer, x As Single, Y As Single)
+
+    If Button = vbRightButton Then
+        trvMessage.SelectedItem = trvMessage.HitTest(x, Y)
+        Call trvMessage_NodeClick(trvMessage.SelectedItem)
+        PopupMenu optmnu(0)
+    End If
+    
+End Sub
+
+Private Sub trvMessage_NodeClick(ByVal Node As MSComctlLib.Node)
+Dim tmpString As String
+Dim txtSQL$
+
+    If trvMessage.SelectedItem Is Nothing Then Exit Sub
+    If InStr(1, trvMessage.SelectedItem.Key, "O") > 0 Or InStr(2, trvMessage.SelectedItem.Key, "Se") > 0 Or InStr(1, trvMessage.SelectedItem.Key, "R") > 0 Then
+        SetMousePointer vb6Hourglass
+        If InStr(2, trvMessage.SelectedItem.Key, "Se") Then
+            tmpString = Left$(trvMessage.SelectedItem.Key, Len(trvMessage.SelectedItem.Key) - 2)
+        Else
+            tmpString = Left$(trvMessage.SelectedItem.Key, Len(trvMessage.SelectedItem.Key) - 1)
+        End If
+        Me.Tag = Val(Right$(tmpString, Len(tmpString) - 1))
+        lbl(0).Tag = Left$(trvMessage.SelectedItem.Key, 1)
+        
+        lstMsg.ListItems.clear
+        lstMsg.ColumnHeaders.clear
+        lstMsg.ColumnHeaders.Add , , , 250
+        txtItem(0).Text = ""
+        btnAttach.Visible = False
+        lblAttach.Caption = ""
+        btnAttach.Tag = ""
+        
+        'Select Case Right$(trvMessage.SelectedItem.key, 2)
+        If Right$(trvMessage.SelectedItem.Key, 1) = "O" Then
+        'Case "O":     'Outgoing messages
+            msgmnu(0).enabled = False
+            msgmnu(1).enabled = True
+            lstMsg.ColumnHeaders.Add , , "Ref #", 800
+            lstMsg.ColumnHeaders.Add , , "To", 1500
+            lstMsg.ColumnHeaders.Add , , "Subject", 2000
+            lstMsg.ColumnHeaders.Add , , "Created On", 1300, lvwColumnRight
+            lstMsg.ColumnHeaders.Add , , "By", 700
+            If Me.Tag = 0 Then
+                txtSQL$ = "SELECT DISTINCT message_id, trip_id, name, message_subject, creation_date, usr_id, attachment_name, message_source FROM message_view WHERE message_status = 'Pending' AND usr_id = '" & gUSRID & "' AND message_type = 'O' ORDER BY creation_date DESC"
+            Else
+                txtSQL$ = "SELECT DISTINCT message_id, trip_id, name, message_subject, creation_date, usr_id, attachment_name, message_source FROM message_view WHERE message_source = '" & lbl(0).Tag & "' AND trip_id = " & Me.Tag & " AND message_status = 'Pending' ORDER BY creation_date DESC"
+            End If
+        ElseIf Right$(trvMessage.SelectedItem.Key, 2) = "Se" Then
+        'Case "S":    'Sent Items
+            msgmnu(0).enabled = False
+            msgmnu(1).enabled = True
+            lstMsg.ColumnHeaders.Add , , "Ref #", 800
+            lstMsg.ColumnHeaders.Add , , "To", 1500
+            lstMsg.ColumnHeaders.Add , , "Subject", 2000
+            lstMsg.ColumnHeaders.Add , , "Sent", 1300, lvwColumnRight
+            lstMsg.ColumnHeaders.Add , , "By", 700
+            If Me.Tag = 0 Then
+                txtSQL$ = "SELECT DISTINCT message_id, trip_id, name, message_subject, date_sent, usr_id, attachment_name, message_source FROM message_view WHERE message_status = 'Sent' AND usr_id = '" & gUSRID & "' AND message_type = 'O' ORDER BY date_sent DESC"
+            Else
+                txtSQL$ = "SELECT DISTINCT message_id, trip_id, name, message_subject, date_sent, usr_id, attachment_name, message_source FROM message_view WHERE message_source = '" & lbl(0).Tag & "' AND trip_id = " & Me.Tag & " AND message_status = 'Sent' ORDER BY date_sent DESC"
+            End If
+        ElseIf Right$(trvMessage.SelectedItem.Key, 1) = "R" Then
+        'Case "R":     'Received Items
+            msgmnu(0).enabled = True
+            msgmnu(1).enabled = False
+            lstMsg.ColumnHeaders.Add , , "Ref #", 800
+            lstMsg.ColumnHeaders.Add , , "From", 1500
+            lstMsg.ColumnHeaders.Add , , "Subject", 2000
+            lstMsg.ColumnHeaders.Add , , "Received", 1300, lvwColumnRight
+            lstMsg.ColumnHeaders.Add , , "By", 700
+            If Me.Tag = 0 Then
+                txtSQL$ = "SELECT DISTINCT message_id, trip_id, name, message_subject, date_sent, usr_id, attachment_name, message_source FROM message_view WHERE (message_status = 'Received' OR message_status = 'FIT') AND usr_id = '" & gUSRID & "' AND message_type = 'O' ORDER BY date_sent DESC"
+            Else
+                txtSQL$ = "SELECT DISTINCT message_id, trip_id, name, message_subject, date_sent, usr_id, attachment_name, message_source FROM message_view WHERE message_source = '" & lbl(0).Tag & "' AND trip_id = " & Me.Tag & " AND (message_status = 'Received' OR message_status = 'FIT') ORDER BY date_sent DESC"
+            End If
+        End If
+        'End Select
+    
+        If ATTEMPT(0, QUERY, txtSQL$, True) > 0 Then
+            Do Until RECSET(0).EOF
+                If Len(Trim$(RECSET(0)("attachment_name"))) > 0 Then
+                    lstMsg.ListItems.Add , "m" & RECSET(0)("message_id"), , "attach", "attach"
+                Else
+                    lstMsg.ListItems.Add , "m" & RECSET(0)("message_id"), ""
+                End If
+                lstMsg.ListItems(lstMsg.ListItems.Count).subItems(1) = RECSET(0)("message_source") & RECSET(0)("trip_id")
+                If Not vb6IsNull(RECSET(0)("name")) Then
+                    lstMsg.ListItems(lstMsg.ListItems.Count).subItems(2) = RECSET(0)("name")
+                Else
+                    lstMsg.ListItems(lstMsg.ListItems.Count).subItems(2) = ""
+                End If
+                lstMsg.ListItems(lstMsg.ListItems.Count).subItems(3) = RECSET(0)("message_subject")
+                If InStr(1, trvMessage.SelectedItem.Key, "O") > 0 Then
+                    lstMsg.ListItems(lstMsg.ListItems.Count).subItems(4) = Format(RECSET(0)("creation_Date"), "mmm d yyyy h:nn AM/PM")
+                Else
+                    lstMsg.ListItems(lstMsg.ListItems.Count).subItems(4) = Format(RECSET(0)("date_sent"), "mmm d yyyy h:nn AM/PM")
+                End If
+                lstMsg.ListItems(lstMsg.ListItems.Count).subItems(5) = RECSET(0)("usr_id")
+                RECSET(0).MoveNext
+            Loop
+            If lstMsg.ListItems.Count > 0 Then
+                'bToggle = True
+                Call lstMsg_ItemClick(lstMsg.ListItems(1))
+            End If
+        End If
+    Else
+        Me.Tag = Val(Right$(trvMessage.SelectedItem.Key, Len(trvMessage.SelectedItem.Key) - 1))
+        lbl(0).Tag = Left$(trvMessage.SelectedItem.Key, 1)
+        
+        lstMsg.ListItems.clear
+        lstMsg.ColumnHeaders.clear
+        lstMsg.ColumnHeaders.Add , , , 50
+        txtItem(0).Text = ""
+        btnAttach.Visible = False
+        lblAttach.Caption = ""
+        btnAttach.Tag = ""
+        msgmnu(0).enabled = True
+        msgmnu(1).enabled = True
+    End If
+    If trvMessage.SelectedItem.Index <= 4 Then
+        optmnu(10).Caption = "&Un-tag As Active"
+    Else
+        optmnu(10).Caption = "&Tag As Active"
+    End If
+    If lstMsg.SelectedItem Is Nothing Then
+        optmnu(10).enabled = False
+    Else
+        optmnu(10).enabled = True
+    End If
+    SetMousePointer vb6Default
+    
+End Sub
+
+Private Sub txtItem_KeyPress(Index As Integer, KeyAscii As Integer)
+
+    KeyAscii = 0
+    
+End Sub
+
+Private Sub createMsg()
+Dim txtSQL$
+Dim i  As Integer, j  As Integer, mkt As Integer
+Dim saveSup As Long, curSup As Long, saveThird As Long, origSup As Long
+Dim e_mail As String, fax As String, saveType As String, message As String, grpName As String
+Dim txtName$, txtAddress$, txtPax$, txtQty$
+Dim tmpsupcode As Integer, tmpdetdate As Date, tmpcomm As String, tmpqty As Integer, tmpDays As Integer
+Dim txtSubject As String, status As String
+
+    If Me.Tag <= 0 Then Exit Sub
+    
+    gDB.BeginTrans
+    SetMousePointer vb6Hourglass
+    txtSQL$ = "SELECT group_name, market_code FROM trip_header WHERE trip_id = " & Me.Tag
+    If ATTEMPT(0, QUERY, txtSQL$, False) > 0 Then
+        grpName = RECSET(0)("group_name")
+        mkt = RECSET(0)("market_code")
+    End If
+    
+    'KC 4/12/2002
+    'Don't issue select statement on basis of market.
+    'If mkt = 1 Then
+    '    txtSQl$ = "SELECT supplier_type, detail_date, rtrim(fit_trip_detail_supplier.comments) AS comments, pool_quantity AS qty, no_days, fit_trip_detail_supplier.supplier_id, room_id, supplier.third_party_id FROM fit_trip_detail_supplier, supplier WHERE trip_id = " & Me.Tag & " AND package_id = 1 AND supplier_type > 0 AND fit_trip_detail_supplier.supplier_id = supplier.supplier_id and pool_quantity IN (0,3) and cstat in ('RF')ORDER BY trip_id, fit_trip_detail_supplier.supplier_id, detail_date, no_days, fit_trip_detail_supplier.comments, supplier_type, supplier.third_party_id, room_id"
+    'Else
+        'txtSQL$ = "SELECT supplier_code AS supplier_type, detail_date, rtrim(comments) AS comments, COUNT(room_id) AS qty, no_days, supplier_id, room_id, third_party_id, pool_quantity FROM fit_trip_room_view WHERE trip_id = " & Me.Tag & " and pool_quantity IN (0,3) and cstat in ('RF')GROUP BY trip_id, detail_date, no_days, comments, supplier_code, third_party_id, supplier_id, room_id, pool_quantity"
+        'Modify to include freesale on request
+        'txtSQL$ = "SELECT supplier_code AS supplier_type, detail_date, rtrim(comments) AS comments, COUNT(room_id) AS qty, no_days, supplier_id, room_id, third_party_id, pool_quantity, package_id, room_type_id, code1, guest_config_id, contract_id, supplier_id, cstat, brand, description FROM fit_trip_room_view WHERE trip_id = " & Me.Tag & " and ((pool_quantity IN (0,3) and cstat in ('RF')) OR (pool_quantity = 1 AND cstat = 'RF')) GROUP BY trip_id, detail_date, no_days, comments, supplier_code, third_party_id, supplier_id, room_id, pool_quantity, package_id, room_type_id, code1, room_id,guest_config_id, contract_id, supplier_id,cstat, brand, description "
+        txtSQL$ = "SELECT supplier_code AS supplier_type, detail_date, rtrim(comments) AS comments, COUNT(room_id) AS qty, no_days, supplier_id,  third_party_id, pool_quantity, package_id, room_type_id, code1, guest_config_id, contract_id, supplier_id, cstat, brand, description, orig_sup, share_id FROM fit_trip_room_view WHERE trip_id = " & Me.Tag & " and ((pool_quantity IN (0,3) and cstat in ('RF')) OR (pool_quantity = 1 AND cstat = 'RF')) GROUP BY trip_id, supplier_id, detail_date, no_days, supplier_code, pool_quantity, comments, package_id, room_type_id, code1, guest_config_id, contract_id, supplier_id, cstat, brand, description, third_party_id, orig_sup, share_id "
+    'End If
+    If ATTEMPT(0, QUERY, txtSQL$, False) > 0 Then
+        saveSup = 0
+        tmpsupcode = 0
+        tmpdetdate = 0
+        tmpcomm = 0
+        tmpqty = 0
+        tmpDays = 0
+        i = 0
+        
+        'Get subject details
+        If vb6IsNull(RECSET(0)("description")) Then
+            txtSubject = RECSET(0)("brand") & " - FIT "
+        Else
+            txtSubject = RECSET(0)("brand") & " - Tour " & RECSET(0)("description")
+        End If
+        message = "Reference: Res # " & Me.Tag & vbCr & vbLf
+        
+        Do Until RECSET(0).EOF
+            i = i + 1
+            'j = 0
+            If RECSET(0)("third_party_id") > 0 Then
+                curSup = RECSET(0)("third_party_id")
+                origSup = RECSET(0)("orig_sup")
+            Else
+                curSup = RECSET(0)("supplier_id")
+                origSup = RECSET(0)("supplier_id")
+            End If
+            
+            If Not (curSup = RECSET(0)("supplier_id") And tmpsupcode = RECSET(0)("supplier_type") And tmpdetdate = RECSET(0)("detail_date") And tmpcomm = RECSET(0)("comments") And tmpqty = RECSET(0)("qty") And tmpDays = RECSET(0)("no_days")) Then
+            'kc ensure we only print 1 line item pre required item.
+               If saveSup <> curSup Then
+                   If i > 1 Then
+                       If saveThird > 0 Then
+                           saveSup = saveThird
+                       End If
+                       txtSQL$ = "SELECT name, e_mail, fax FROM supplier_message_view WHERE supplier_id = " & saveSup
+                       If ATTEMPT(3, QUERY, txtSQL$, False) > 0 Then
+                           If Len(Format(RECSET(3)("e_mail"))) > 1 Then
+                               txtAddress$ = "SMTP:" & Format(RECSET(3)("e_mail"))
+                           Else
+                               If Not vb6IsNull(RECSET(3)("fax")) Then
+                                   txtAddress$ = "fax:@" & RECSET(3)("fax")
+                               End If
+                           End If
+                           txtName$ = FixQuote(Format(RECSET(3)("name")))
+                            'KC Insert pax hotel requests/comments
+                            txtSQL$ = "SELECT  first_name + ' ' + last_name as pax_name, hotel_comments, description FROM pax_list FULL JOIN pax_request_view1 ON  pax_list.trip_id = pax_request_view1.trip_id And pax_list.pax_id = pax_request_view1.pax_id WHERE pax_list.trip_id = " & Me.Tag
+                            If Not (ATTEMPT(1, QUERY, txtSQL$, True) < 0) Then
+                                message = message & vbCr & vbLf
+                                Do While Not RECSET(1).EOF
+                                    If Len(RTrim(RECSET(1)("hotel_comments"))) > 0 Then
+                                        message = message & vbCr & vbLf & RECSET(1)("hotel_comments") & " - " & RECSET(1)("pax_name")
+                                    End If
+                                    If Not vb6IsNull(RECSET(1)("description")) Then
+                                        message = message & vbCr & vbLf & RECSET(1)("description") & " - " & RECSET(1)("pax_name")
+                                    End If
+                                    RECSET(1).MoveNext
+                                Loop
+                            End If
+                           
+                           message = message & vbCr & vbLf & vbCr & vbLf & "Thanks & Regards,"
+                            'get user name
+                            'get user company
+                            txtSQL$ = "SELECT first_name + ' ' + last_name as user_name, office_name, company_name, department, a.fax, phone, email, a.address_1, a.address_2, a.address_3, a.city, a.zip, a.state_name, a.country_name, users.office_id FROM users, company, department_view as a WHERE usr_id = '" & gUSRID & "' AND users.company_code = company.company_code AND users.department_id = a.department_id"
+                            If ATTEMPT(1, QUERY, txtSQL$, True) > 0 Then
+                                message = message & vbCr & vbLf & vbCr & vbLf & RECSET(1)("user_name")
+                                'Connections (display office name)
+                                If RECSET(1)("office_id") = 14 Then
+                                    message = message & vbCr & vbLf & RECSET(1)("office_name") & vbCr & vbLf & RECSET(1)("department")
+                                Else
+                                    message = message & vbCr & vbLf & RECSET(1)("company_name") & vbCr & vbLf & RECSET(1)("department")
+                                End If
+                                message = message & vbCr & vbLf & "Phone: " & RECSET(1)("phone")
+                                message = message & vbCr & vbLf & "Fax: " & RECSET(1)("fax")
+                                'KC 20/5/2003 - include email for Kangaroo Island
+                                If RECSET(1)("office_id") = 13 Then
+                                    message = message & vbCr & vbLf & "Email:  " & RECSET(1)("email")
+                                End If
+                                message = message & vbCr & vbLf & vbCr & vbLf & RECSET(1)("address_1")
+                                If Len(RECSET(1)("address_2")) > 0 Then
+                                    message = message & vbCr & vbLf & RECSET(1)("address_2")
+                                End If
+                                If Len(RECSET(1)("address_3")) > 0 Then
+                                    message = message & vbCr & vbLf & RECSET(1)("address_3")
+                                End If
+                                message = message & vbCr & vbLf & RECSET(1)("city") & "   " & RECSET(1)("zip")
+                                message = message & vbCr & vbLf & RECSET(1)("state_name")
+                                message = message & vbCr & vbLf & RECSET(1)("country_name")
+                            End If
+                           
+                           message = FixQuote(message)
+                           
+                           txtSQL$ = "INSERT INTO message (trip_id, supplier_id, creation_date, usr_id, message_subject, message_content, message_code, message_status, recipient_name, recipient_address, message_source) Values (" & Me.Tag & ", " & saveSup & ", convert(datetime,GETDATE(),1), '" & gUSRID & "', '" & txtSubject & "', '" & message & "', 1, 'Pending', '" & txtName$ & "', '" & txtAddress$ & "', 'B')"
+                           If ATTEMPT(1, TRANSACTION, txtSQL$, False) < 0 Then
+                               gDB.RollbackTrans
+                               SetMousePointer vb6Default
+                               Exit Sub
+                           End If
+                           message = "Please confirm the following - Res # " & Me.Tag & vbCr & vbLf
+                       End If
+                   End If
+               End If
+               saveSup = curSup
+               'KC 20/1/2003 - Remove market code check
+               'If mkt = 1 Then
+               '    txtSQl$ = "SELECT room_id, pax_id, last_name + ', ' + first_name AS pax_name FROM pax_room_view WHERE trip_id = " & Me.Tag & " AND list_id = " & RECSET(0)("room_id")
+               '    If ATTEMPT(2, QUERY, txtSQl$, False) > 0 Then
+               '        j = 0
+               '        Do Until RECSET(2).EOF
+               '            j = j + 1
+               '            txtPax$ = txtPax$ & j & ". " & FixQuote(Format(RECSET(2)("pax_name"))) & vbCrLf
+               '            RECSET(2).MoveNext
+               '        Loop
+               '    End If
+               'Else
+                   txtSQL$ = "SELECT room_id, pax_id, pax_name, pax_type_desc FROM fit_room_item_view WHERE trip_id = " & Me.Tag & " AND supplier_code = " & RECSET(0)("supplier_type") & " AND detail_date >= '" & RECSET(0)("detail_date") & "' AND detail_date < '" & DateAdd("d", 1, RECSET(0)("detail_date")) & "' AND rtrim(comments) + ' ' + rtrim(comments3) = '" & FixQuote(Trim$(RECSET(0)("comments"))) & "'"
+                   If ATTEMPT(2, QUERY, txtSQL$, False) > 0 Then
+                       j = 0
+                       Do Until RECSET(2).EOF
+                           j = j + 1
+                           If j = 1 Then
+                               txtPax$ = FixQuote(Format(RECSET(2)("pax_name"))) & " (" & RECSET(2)("pax_type_desc") & ")"
+                           Else
+                               txtPax$ = txtPax$ & " / " & FixQuote(Format(RECSET(2)("pax_name"))) & " (" & RECSET(2)("pax_type_desc") & ")"
+                           End If
+                           RECSET(2).MoveNext
+                       Loop
+                   End If
+               'End If
+               
+               txtQty$ = RECSET(0)("qty")
+               
+                'check pool-qty - set to "" if request else "cancel"
+               If RECSET(0)("pool_quantity") = 3 Then
+                    message = message & vbCr & vbLf
+                    status = "Please Cancel - "
+                Else
+                    message = message & vbCr & vbLf
+                    status = "Please Book - "
+                End If
+                                   
+               Select Case RECSET(0)("supplier_type")
+               Case 1, 10, 12:
+                    If RECSET(0)("share_id") Then
+                        message = message & vbCr & vbLf & status & "IN " & Format(RECSET(0)("detail_date"), "mmm d") & " OUT " & Format(DateAdd("d", RECSET(0)("no_days"), RECSET(0)("detail_date")), "mmm d yyyy") & " - " & txtQty$ & " Passenger(s) " & RECSET(0)("comments")
+                        If Len(txtPax$) > 1 Then
+                            message = message & " For " & txtPax$
+                        End If
+                    Else
+                        message = message & vbCr & vbLf & status & "IN " & Format(RECSET(0)("detail_date"), "mmm d") & " OUT " & Format(DateAdd("d", RECSET(0)("no_days"), RECSET(0)("detail_date")), "mmm d yyyy") & " - " & txtQty$ & " Room(s) " & RECSET(0)("comments")
+                        If Len(txtPax$) > 1 Then
+                            message = message & " For " & txtPax$
+                        End If
+                    End If
+               Case 8:
+                   message = message & vbCr & vbLf & status & "IN " & Format(RECSET(0)("detail_date"), "mmm d") & " OUT " & Format(DateAdd("d", RECSET(0)("no_days"), RECSET(0)("detail_date")), "mmm d yyyy") & " - " & txtQty$ & " Passenger(s) " & RECSET(0)("comments")
+                   If Len(txtPax$) > 1 Then
+                       message = message & " For " & txtPax$
+                   End If
+               Case 2, 3, 4:
+                   message = message & vbCr & vbLf & status & "ON " & Format(RECSET(0)("detail_date"), "mmm d yyyy") & " - " & RECSET(0)("no_days") & " day(s), " & RECSET(0)("comments") & ", " & j & " Passenger(s)"
+                   If Len(txtPax$) > 1 Then
+                       message = message & " for " & txtPax$
+                   End If
+               Case Else
+                   message = message & vbCr & vbLf & status & "ON " & Format(RECSET(0)("detail_date"), "mmm d yyyy") & " - " & RECSET(0)("no_days") & "  Day(s) " & RECSET(0)("comments") & ", " & j & " Passenger(s)"
+                   If Len(txtPax$) > 1 Then
+                        message = message & " for " & txtPax$
+                   End If
+               End Select
+            End If
+
+            If (RECSET(0)("cstat") = "RF" Or RECSET(0)("cstat") = "D") Then
+                txtSQL$ = "UPDATE fit_trip_detail_supplier SET cstat = 'SF' WHERE trip_id = " & Me.Tag & " AND detail_date = '" & RECSET(0)("detail_date") & "' AND package_id = " & RECSET(0)("package_id") & " AND contract_id = " & RECSET(0)("contract_id") & " AND supplier_type = " & RECSET(0)("supplier_type") & " AND supplier_id = " & origSup & " AND guest_config_id = " & RECSET(0)("guest_config_id") & " AND room_type_id = " & RECSET(0)("room_type_id") & " AND code1 = " & RECSET(0)("code1")
+                If ATTEMPT(0, TRANSACTION, txtSQL$, False) < 0 Then
+                    gDB.RollbackTrans
+                    SetMousePointer vb6Default
+                    Exit Sub
+                End If
+           
+            ElseIf RECSET(0)("cstat") = "R" Then
+                txtSQL$ = "UPDATE fit_trip_detail_supplier SET cstat = 'C' WHERE trip_id = " & Me.Tag & " AND detail_date = '" & RECSET(0)("detail_date") & "' AND package_id = " & RECSET(0)("package_id") & " AND contract_id = " & RECSET(0)("contract_id") & " AND supplier_type = " & RECSET(0)("supplier_type") & " AND supplier_id = " & origSup & " AND guest_config_id = " & RECSET(0)("guest_config_id") & " AND room_type_id = " & RECSET(0)("room_type_id") & " AND code1 = " & RECSET(0)("code1")
+                If ATTEMPT(0, TRANSACTION, txtSQL$, False) < 0 Then
+                    gDB.RollbackTrans
+                    SetMousePointer vb6Default
+                    Exit Sub
+                End If
+           
+            End If
+
+              
+            tmpsupcode = RECSET(0)("supplier_type")
+            tmpdetdate = RECSET(0)("detail_date")
+            tmpcomm = RECSET(0)("comments")
+            tmpqty = RECSET(0)("qty")
+            tmpDays = RECSET(0)("no_days")
+            RECSET(0).MoveNext
+        Loop
+            
+        txtSQL$ = "SELECT e_mail, fax FROM supplier_message_view WHERE supplier_id = " & saveSup
+        If ATTEMPT(3, QUERY, txtSQL$, False) > 0 Then
+            If Not vb6IsNull(RECSET(3)("e_mail")) And Trim$(Len(RECSET(3)("e_mail"))) > 1 Then
+                saveType = "Email"
+            ElseIf Not vb6IsNull(RECSET(3)("fax")) And Trim$(Len(RECSET(3)("fax"))) > 1 Then
+                saveType = "Fax"
+            End If
+            
+            'KC Insert pax hotel requests/comments
+            'txtSQL$ = "SELECT  first_name + ' ' + last_name as pax_name, hotel_comments, description FROM pax_list FULL JOIN pax_request_view1 ON  pax_list.trip_id = pax_request_view1.trip_id And pax_list.pax_id = pax_request_view1.pax_id WHERE pax_list.trip_id = " & Me.Tag & " AND type = 2"
+            txtSQL$ = "SELECT  first_name + ' ' + last_name as pax_name, hotel_comments, description FROM pax_list LEFT JOIN pax_request_view1 ON  pax_list.trip_id = pax_request_view1.trip_id And pax_list.pax_id = pax_request_view1.pax_id AND type = 2 WHERE pax_list.trip_id = " & Me.Tag
+            
+            If Not (ATTEMPT(0, QUERY, txtSQL$, True) < 0) Then
+                message = message & vbCr & vbLf
+                Do While Not RECSET(0).EOF
+                    If Len(RTrim(RECSET(0)("hotel_comments"))) > 0 Then
+                        message = message & vbCr & vbLf & RECSET(0)("hotel_comments") & " - " & RECSET(0)("pax_name")
+                    End If
+                    If Not vb6IsNull(RECSET(0)("description")) Then
+                        message = message & vbCr & vbLf & RECSET(0)("description") & " - " & RECSET(0)("pax_name")
+                    End If
+                    RECSET(0).MoveNext
+                Loop
+            End If
+            message = message & vbCr & vbLf & "Please Confirm."
+            message = message & vbCr & vbLf & vbCr & vbLf & "Thanks & Regards"
+            'get user name
+            'get user company
+            txtSQL$ = "SELECT first_name + ' ' + last_name as user_name, company_name, office_name, department, a.fax, email, phone, a.address_1, a.address_2, a.address_3, a.city, a.zip, a.state_name, a.country_name, users.office_id FROM users, company, department_view as a WHERE usr_id = '" & gUSRID & "' AND users.company_code = company.company_code AND users.department_id = a.department_id"
+            If ATTEMPT(1, QUERY, txtSQL$, True) > 0 Then
+                message = message & vbCr & vbLf & vbCr & vbLf & RECSET(1)("user_name")
+                'Connections(display office name)
+                If RECSET(1)("office_id") = 14 Then
+                    message = message & vbCr & vbLf & RECSET(1)("office_name") & vbCr & vbLf & RECSET(1)("department")
+                Else
+                    message = message & vbCr & vbLf & RECSET(1)("company_name") & vbCr & vbLf & RECSET(1)("department")
+                End If
+                message = message & vbCr & vbLf & "Phone: " & RECSET(1)("phone")
+                message = message & vbCr & vbLf & "Fax: " & RECSET(1)("fax")
+                'KC 20/5/2003 - include email for Kangaroo Island
+                If RECSET(1)("office_id") = 13 Then
+                    message = message & vbCr & vbLf & "Email:  " & RECSET(1)("email")
+                End If
+                message = message & vbCr & vbLf & vbCr & vbLf & RECSET(1)("address_1")
+                If Len(RECSET(1)("address_2")) > 0 Then
+                    message = message & vbCr & vbLf & RECSET(1)("address_2")
+                End If
+                If Len(RECSET(1)("address_3")) > 0 Then
+                    message = message & vbCr & vbLf & RECSET(1)("address_3")
+                End If
+                message = message & vbCr & vbLf & RECSET(1)("city") & "   " & RECSET(1)("zip")
+                message = message & vbCr & vbLf & RECSET(1)("state_name")
+                message = message & vbCr & vbLf & RECSET(1)("country_name")
+            End If
+            
+            message = FixQuote(message)
+            txtSQL$ = "SELECT name, e_mail FROM supplier_message_view WHERE supplier_id = " & saveSup
+            If ATTEMPT(3, QUERY, txtSQL$, False) > 0 Then
+                If Not vb6IsNull(RECSET(3)("name")) Then
+                    txtName$ = RECSET(3)("name")
+                Else
+                    txtName$ = ""
+                End If
+                If Not vb6IsNull(RECSET(3)("e_mail")) Then
+                    txtAddress$ = "SMTP:" & RECSET(3)("e_mail")
+                Else
+                    txtAddress$ = ""
+                End If
+            End If
+            txtSQL$ = "INSERT INTO message (trip_id, supplier_id, creation_date, message_type, usr_id, message_subject, message_content, message_code, message_status, recipient_name, recipient_address, message_source) Values (" & Me.Tag & ", " & saveSup & ", convert(datetime,GETDATE(),1), '" & saveType & "', '" & gUSRID & "', '" & FixQuote(txtSubject) & "', '" & FixQuote(message) & "', 1, 'Pending', '" & FixQuote(txtName$) & "', '" & FixQuote(txtAddress$) & "', 'B')"
+            If ATTEMPT(1, TRANSACTION, txtSQL$, False) < 0 Then
+                gDB.RollbackTrans
+                SetMousePointer vb6Default
+                Exit Sub
+            End If
+        End If
+    End If
+
+    gDB.CommitTrans
+    SetMousePointer vb6Default
+    Call trvMessage_NodeClick(trvMessage.SelectedItem)
+    
+End Sub

@@ -1,0 +1,86 @@
+Private Sub LoadSideBarMenu()
+
+    Dim rsSQL           As String
+    Dim rs              As ADODB.Recordset
+    Dim rsOpen          As Boolean
+    Dim cmd             As ADODB.Command
+    
+    Dim lastNode        As String
+    Dim nodeNum         As Integer
+    Dim nodeName        As String
+    Dim itemKey         As String
+    Dim icName          As String
+    Dim nImage          As Integer
+    Dim osp             As Integer
+        
+    rsOpen = False
+    osp = Screen.MousePointer
+    On Error GoTo LoadMenu_Err
+    Screen.MousePointer = vbHourglass
+    With Me.SideBar
+        nodeNum = .Folders.Count
+        Do Until nodeNum < 1
+            .Folders.Remove 1
+            nodeNum = .Folders.Count
+        Loop
+    End With
+    
+    rsSQL = "usp_secLoadMenu"
+    Set cmd = SetSQLStoredProc(rsSQL, gDB, _
+            "@usrID", secLogonName, _
+            "@defID", -1)
+    Set rs = cmd.Execute
+    rsOpen = True
+    nodeNum = 0
+    
+    With rs
+        If Not .EOF Then
+            lastNode = "xkjdj2cXYZZYoioi9803"
+            Do Until .EOF
+                nImage = NullToZero(.Fields("m_image"))
+                nImage = minmaxImage(nImage)
+                icName = Me.gImageList.ListImages(nImage).key
+                Select Case ![obj_type]
+                    Case 0
+                        If lastNode <> ![menu_def_id] Then
+                            lastNode = ![menu_def_id]
+                            nodeNum = nodeNum + 1
+                            nodeName = "N" & nodeNum
+                            Me.SideBar.AddFolder _
+                                    Trim$(![m_text]), nodeName
+                        End If
+                    Case 2, 3, 4
+                        itemKey = nodeNum & ":" & NullToZero(![obj_type]) & ":" & NullToZero(![obj_id])
+                        Me.SideBar.Folders(nodeName).AddItem _
+                                Trim$(![m_text]), itemKey, icName
+                End Select
+                .MoveNext
+            Loop
+        End If
+    End With
+    
+LoadMenu_End:
+    On Error Resume Next
+    Screen.MousePointer = osp
+    If rsOpen Then
+        rsOpen = False
+        rs.Close
+    End If
+    Set rs = Nothing
+    Set cmd = Nothing
+    Exit Sub
+LoadMenu_Err:
+    EHandler Err.Number, Err.Description, "Error constructing Sidebar Menu."
+    GoTo LoadMenu_End
+    
+End Sub
+Private Sub SideBar_FolderItemClick(FolderItem As SideBarVB.FolderItem)
+    Dim kIdx    As Long
+    Dim kid     As Long
+    Dim ktyp    As Long
+    
+    UnpackNodeTag FolderItem.key, kIdx, ktyp, kid
+    If kid > 0 And ktyp > 2 Then
+        RunMenuOption kid
+    End If
+End Sub

@@ -1,0 +1,6 @@
+modSubMain = -184, 32, 438, 446, 
+modConsoleOutput = 0, 0, 0, 0, C
+modGlobal = 0, 0, 0, 0, C
+modJSPipes = 22, 22, 639, 436, 
+clsSetDfltPrinter = 0, 0, 0, 0, C
+frmdummy = 0, 0, 0, 0, C, 66, 66, 529, 480, C

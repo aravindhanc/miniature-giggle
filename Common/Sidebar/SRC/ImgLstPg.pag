@@ -1,0 +1,101 @@
+VERSION 5.00
+Begin VB.PropertyPage ImageListPage 
+   Caption         =   "Imagelist"
+   ClientHeight    =   3495
+   ClientLeft      =   0
+   ClientTop       =   0
+   ClientWidth     =   5925
+   PaletteMode     =   0  'Halftone
+   ScaleHeight     =   3495
+   ScaleWidth      =   5925
+   Begin VB.CheckBox checkStyle 
+      Caption         =   "Large Icons"
+      Height          =   255
+      Left            =   240
+      TabIndex        =   4
+      Top             =   1200
+      Width           =   1815
+   End
+   Begin VB.ComboBox cboImageList2 
+      Height          =   315
+      Left            =   1440
+      Sorted          =   -1  'True
+      TabIndex        =   3
+      Top             =   720
+      Width           =   2055
+   End
+   Begin VB.ComboBox cboImageList 
+      Appearance      =   0  'Flat
+      Height          =   315
+      ItemData        =   "ImgLstPg.pgx":0000
+      Left            =   1440
+      List            =   "ImgLstPg.pgx":0002
+      Sorted          =   -1  'True
+      TabIndex        =   1
+      Top             =   240
+      Width           =   2055
+   End
+   Begin VB.Label lblImageList 
+      Caption         =   "&Small Icons :"
+      Height          =   195
+      Index           =   1
+      Left            =   210
+      TabIndex        =   2
+      Top             =   720
+      Width           =   1065
+   End
+   Begin VB.Label lblImageList 
+      Caption         =   "&Large Icons :"
+      Height          =   195
+      Index           =   0
+      Left            =   210
+      TabIndex        =   0
+      Top             =   300
+      Width           =   1065
+   End
+End
+Attribute VB_Name = "ImageListPage"
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = False
+Attribute VB_PredeclaredId = False
+Attribute VB_Exposed = False
+Option Explicit
+
+Private Sub checkStyle_Click()
+    Changed = True
+End Sub
+Private Sub PropertyPage_ApplyChanges()
+    'Has anything been selected
+    If Len(cboImageList.text) Then
+        SelectedControls(0).LargeImageList = cboImageList.text
+    End If
+    If Len(cboImageList2.text) Then
+        SelectedControls(0).SmallImageList = cboImageList2.text
+    End If
+    SelectedControls(0).IconStyle = checkStyle.Value
+    
+End Sub
+Private Sub PropertyPage_SelectionChanged()
+
+    checkStyle.Value = SelectedControls(0).IconStyle
+
+    'Clear the list
+    cboImageList.clear
+    cboImageList2.clear
+    
+    'Enum the container to see if there are any ImageLists
+    Dim I As Long
+    For I = 0 To SelectedControls(0).ParentControls.Count - 1
+        If TypeName(SelectedControls(0).ParentControls(I)) = "ImageList" Then
+            cboImageList.AddItem SelectedControls(0).ParentControls(I).Name
+            cboImageList2.AddItem SelectedControls(0).ParentControls(I).Name
+        End If
+    Next I
+
+    cboImageList.text = SelectedControls(0).LargeImageList
+    cboImageList2.text = SelectedControls(0).SmallImageList
+    cboImageList.Refresh
+    cboImageList2.Refresh
+    PropertyPage.Refresh
+
+End Sub

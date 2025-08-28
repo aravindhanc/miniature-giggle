@@ -1,0 +1,15 @@
+modCrystalCommon = 0, 0, 0, 0, C
+modCrystalGlobal = 0, 0, 0, 0, C
+modSubMain = 0, 0, 0, 0, C
+frmAutoRptSubCat = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+frmCrystalV = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+frmAutoRpt = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+frmAutoRptJobCat = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+frmARParamTest = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+modCrystalInterface = 0, 0, 0, 0, C
+frmARDeliveryEnt = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+frmCopyJob = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+modAutoReportInit = 0, 0, 0, 0, C
+modAutoReportSTDRoutines = 0, 0, 0, 0, C
+frmAutoRptJobTypes = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+frmAutoRptCategories = 0, 0, 0, 0, C, 0, 0, 0, 0, C

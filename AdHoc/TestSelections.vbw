@@ -1,0 +1,11 @@
+ctlGetCustSelections = 65, 30, 671, 474, , 110, 110, 599, 554, C
+ctlGetProdSelections = 35, 30, 652, 474, , 0, 0, 489, 444, C
+frmCTLTest = -7, 10, 651, 454, , 18, 15, 693, 535, C
+ctlGetCtrySelections = 125, 103, 609, 547, , 88, 88, 572, 532, C
+ctlGetOfficeDept = 22, 22, 661, 466, , 40, 124, 524, 568, C
+frmQryToText = 100, 48, 640, 492, , 102, 17, 586, 461, C
+modTestSelGlobal = 110, 110, 594, 554, 
+modTestSelCommon = 0, 0, 621, 444, C
+frmQryDisplay = 66, 66, 550, 510, C, 75, 57, 559, 534, C
+ctlGetIndCust = 59, 57, 637, 501, , 26, 40, 651, 484, C
+frmSQLDisplay = 154, 154, 638, 598, C, 119, 47, 603, 491, C
